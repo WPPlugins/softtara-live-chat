@@ -1,0 +1,4732 @@
+# Copyright (C) 2026 Softtara
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Softtara Live Chat 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/softtara-live-chat\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-24T23:55:53+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: softtara-live-chat\n"
+
+#. Plugin Name of the plugin
+#: softtara-live-chat.php
+msgid "Softtara Live Chat"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: softtara-live-chat.php
+msgid "https://softtara.com/"
+msgstr ""
+
+#. Description of the plugin
+#: softtara-live-chat.php
+msgid "Live chat, help desk and support tickets for WordPress. Conversations, requests and contact details stay in your own database."
+msgstr ""
+
+#. Author of the plugin
+#: softtara-live-chat.php
+msgid "Softtara"
+msgstr ""
+
+#: includes/Admin/Menu.php:50
+#: includes/Admin/Menu.php:51
+#: includes/Admin/WorkspacePage.php:26
+#: includes/Frontend/Strings.php:137
+msgid "Softtara Support"
+msgstr ""
+
+#: includes/Admin/Menu.php:62
+#: includes/Frontend/Strings.php:98
+#: includes/Frontend/Strings.php:383
+#: includes/Frontend/Strings.php:523
+#: includes/Frontend/Strings.php:766
+#: includes/Frontend/Strings.php:866
+#: includes/Frontend/Strings.php:878
+#: includes/Privacy/PersonalData.php:185
+msgid "Chats"
+msgstr ""
+
+#: includes/Admin/Menu.php:63
+#: includes/Frontend/Strings.php:303
+msgid "Overview"
+msgstr ""
+
+#: includes/Admin/Menu.php:64
+#: includes/Frontend/Strings.php:304
+msgid "Tickets"
+msgstr ""
+
+#: includes/Admin/Menu.php:65
+#: includes/Frontend/Strings.php:305
+msgid "Contacts"
+msgstr ""
+
+#: includes/Admin/Menu.php:66
+#: includes/Frontend/Strings.php:748
+msgid "Reports"
+msgstr ""
+
+#: includes/Admin/Menu.php:67
+#: includes/Frontend/Strings.php:99
+msgid "Saved replies"
+msgstr ""
+
+#: includes/Admin/Menu.php:68
+#: includes/Frontend/Strings.php:227
+#: includes/Frontend/Strings.php:306
+#: includes/Rest/ReportsController.php:171
+#: includes/Rest/ReportsController.php:213
+msgid "Team"
+msgstr ""
+
+#: includes/Admin/Menu.php:69
+#: includes/Frontend/Strings.php:307
+#: includes/Frontend/Strings.php:495
+msgid "Your settings"
+msgstr ""
+
+#: includes/Admin/Menu.php:70
+#: includes/Frontend/Strings.php:520
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/Menu.php:79
+#: includes/Admin/StatusPage.php:241
+#: includes/Frontend/Strings.php:100
+msgid "System status"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:38
+msgid "Unknown action."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:84
+msgid "PHP version"
+msgstr ""
+
+#. translators: 1: running PHP version, 2: required version
+#. translators: 1: running WordPress version, 2: required version
+#: includes/Admin/StatusPage.php:87
+#: includes/Admin/StatusPage.php:93
+#, php-format
+msgid "Running %1$s. Needs %2$s or newer."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:90
+msgid "WordPress version"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:98
+msgid "Database schema"
+msgstr ""
+
+#. translators: %d: schema version number
+#: includes/Admin/StatusPage.php:102
+#, php-format
+msgid "Up to date at version %d."
+msgstr ""
+
+#. translators: 1: installed version, 2: expected version
+#: includes/Admin/StatusPage.php:104
+#, php-format
+msgid "Installed version %1$d, expected %2$d. Use “Repair database tables” below."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:110
+#: includes/Admin/StatusPage.php:266
+msgid "Database tables"
+msgstr ""
+
+#. translators: 1: number of problem tables, 2: total tables
+#: includes/Admin/StatusPage.php:114
+#, php-format
+msgid "%1$d of %2$d table is missing or incomplete."
+msgid_plural "%1$d of %2$d tables are missing or incomplete."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of tables
+#: includes/Admin/StatusPage.php:116
+#, php-format
+msgid "All %d tables are present with every expected column."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:121
+msgid "Database character set"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:124
+msgid "utf8mb4, so messages can contain emoji and every script."
+msgstr ""
+
+#. translators: %s: character set name
+#: includes/Admin/StatusPage.php:126
+#, php-format
+msgid "The database uses %s. Messages with emoji may be rejected; ask your host to convert to utf8mb4."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:133
+msgid "HTTPS"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:136
+msgid "Visitor session cookies are sent only over encrypted connections."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:137
+msgid "The site address is not HTTPS, so visitor cookies cannot be marked Secure. Switch the site to HTTPS before going live."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:143
+msgid "WP-Cron is turned off on this site. Make sure a server cron job calls wp-cron.php, or expired sessions will not be cleaned up."
+msgstr ""
+
+#. translators: %s: human time difference, e.g. "3 hours"
+#: includes/Admin/StatusPage.php:148
+#, php-format
+msgid "Daily clean-up of expired sessions and links runs next in %s."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:149
+msgid "Daily clean-up is not scheduled. Deactivate and reactivate the plugin to schedule it."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:152
+msgid "Scheduled maintenance"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:158
+msgid "Persistent object cache"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:161
+msgid "In use. Agent permissions are cached between requests."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:162
+msgid "Not in use. The plugin works without one; busy sites benefit from Redis or Memcached."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:172
+msgid "Private file storage"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:177
+msgid "The web server cannot write to the storage folder, so attachments cannot be saved (messages still are). Make the folder and its sub-folders owned by the web server user. This usually happens when WP-CLI or a deploy script ran as a different user."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:185
+msgid "The folder is ready. Run the storage check below to confirm files cannot be opened by URL."
+msgstr ""
+
+#. translators: %s: human time difference
+#: includes/Admin/StatusPage.php:189
+#, php-format
+msgid "Checked %s ago."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:195
+msgid "Files cannot be opened by URL. They are served only after a permission check."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:207
+msgid "Your web server ignores the deny rules (common on Nginx). File names are random and links never point here, but add a deny rule for the folder (see the plugin’s installation notes)."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:213
+msgid "The site could not request its own URL, so exposure could not be tested. This is common on local or firewalled servers."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:220
+#: includes/Admin/WorkspacePage.php:24
+msgid "You do not have permission to view this page."
+msgstr ""
+
+#. translators: %d: number of failed checks
+#: includes/Admin/StatusPage.php:232
+#, php-format
+msgid "%d check failed. The plugin may not work until it is fixed."
+msgid_plural "%d checks failed. The plugin may not work until they are fixed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of warnings
+#: includes/Admin/StatusPage.php:235
+#, php-format
+msgid "Everything required is working. %d item needs attention before going live."
+msgid_plural "Everything required is working. %d items need attention before going live."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/StatusPage.php:237
+msgid "Everything required is working."
+msgstr ""
+
+#. translators: %s: plugin version
+#: includes/Admin/StatusPage.php:246
+#, php-format
+msgid "Softtara Live Chat, version %s"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:254
+msgid "Checks"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:267
+msgid "Row counts are estimates from the database engine and can lag slightly behind."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:272
+msgid "Table"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:273
+msgid "State"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:274
+msgid "Rows"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:286
+msgid "Missing"
+msgstr ""
+
+#. translators: %s: comma-separated column names
+#: includes/Admin/StatusPage.php:289
+#, php-format
+msgid "Missing columns: %s"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:291
+msgid "Complete"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:304
+msgid "Tools"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:307
+#: includes/Admin/StatusPage.php:310
+msgid "Repair database tables"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:308
+msgid "Creates missing tables, columns and indexes, then runs any pending upgrades. Existing conversations and tickets are never removed."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:314
+msgid "Check file storage"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:315
+msgid "Writes a temporary file to private storage and tries to open it by URL, then deletes it."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:317
+msgid "Run storage check"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:322
+msgid "When the plugin is deleted"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:328
+msgid "Currently: deleting the plugin from the Plugins screen permanently removes all conversations, tickets, contacts, files and settings."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:329
+msgid "Currently: all data is kept if the plugin is deleted, so reinstalling restores everything. Deactivating never removes data."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:339
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:343
+msgid "I understand this cannot be undone (required when turning deletion on)"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:345
+msgid "Save data policy"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:350
+msgid "Recent errors"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:352
+msgid "No errors recorded. Failures such as undelivered email or a failed upgrade will be listed here, without message contents or personal details."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:365
+msgid "Clear error list"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:370
+msgid "Your access"
+msgstr ""
+
+#. translators: %d: number of agents
+#: includes/Admin/StatusPage.php:375
+#, php-format
+msgid "%d person is set up as an agent."
+msgid_plural "%d people are set up as agents."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/StatusPage.php:377
+msgid "The Agents screen arrives in the next release; until then agents are managed through the REST API."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:386
+msgid "allowed"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:386
+msgid "not allowed"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:409
+msgid "Database tables repaired. All tables are complete."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:410
+msgid "Some tables could still not be created. Check that the database user may create and alter tables, then try again."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:411
+msgid "Storage check finished. The result is shown under “Private file storage”."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:412
+msgid "Data policy saved. All plugin data will be deleted when the plugin is deleted."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:413
+msgid "Data policy saved. Data will be kept if the plugin is deleted."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:414
+msgid "Nothing changed. Tick “I understand this cannot be undone” to turn on deletion."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:415
+msgid "Error list cleared."
+msgstr ""
+
+#: includes/Admin/StatusPage.php:435
+msgid "Passed"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:436
+msgid "Needs attention"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:437
+msgid "Failed"
+msgstr ""
+
+#: includes/Admin/StatusPage.php:438
+msgid "Note"
+msgstr ""
+
+#: includes/Admin/WorkspacePage.php:27
+msgid "The support workspace needs JavaScript."
+msgstr ""
+
+#: includes/Auth/Capabilities.php:48
+msgid "Open the support workspace"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:49
+msgid "View chats"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:50
+msgid "Reply to chats"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:51
+msgid "Add private notes to chats"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:52
+msgid "Claim, assign and transfer chats"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:53
+msgid "Delete chats permanently"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:54
+msgid "View tickets"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:55
+msgid "Reply to tickets"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:56
+msgid "Add private notes to tickets"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:57
+msgid "Change ticket status, priority, category and tags"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:58
+msgid "Claim, assign and transfer tickets"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:59
+msgid "Create tickets for customers"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:60
+msgid "Delete tickets permanently"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:61
+msgid "View contact profiles"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:62
+msgid "Manage shared saved replies"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:63
+msgid "Manage agents"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:64
+msgid "Manage teams"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:65
+msgid "Manage ticket forms and categories"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:66
+msgid "View reports"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:67
+msgid "Export reports"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:68
+msgid "Manage plugin settings"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:69
+msgid "See work across all teams"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:104
+msgid "Manager"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:105
+#: includes/Frontend/Strings.php:865
+#: includes/Rest/ReportsController.php:156
+#: includes/Rest/ReportsController.php:171
+#: includes/Rest/ReportsController.php:213
+msgid "Agent"
+msgstr ""
+
+#: includes/Auth/Capabilities.php:106
+msgid "Supervisor (read-only)"
+msgstr ""
+
+#: includes/Auth/PortalAccess.php:69
+msgid "Could not sign you in. Try the link again."
+msgstr ""
+
+#: includes/Auth/TicketAccessTokens.php:86
+#: includes/Auth/VisitorIdentity.php:64
+#: includes/Frontend/Strings.php:938
+msgid "Too many attempts. Wait a few minutes and try again."
+msgstr ""
+
+#: includes/Auth/TicketAccessTokens.php:89
+#: includes/Auth/TicketAccessTokens.php:98
+msgid "This link is not valid."
+msgstr ""
+
+#: includes/Auth/TicketAccessTokens.php:101
+msgid "This link has been turned off. Request a new one."
+msgstr ""
+
+#: includes/Auth/TicketAccessTokens.php:104
+msgid "This link has expired. Request a new one."
+msgstr ""
+
+#: includes/Auth/TicketAccessTokens.php:117
+msgid "This link has already been used. Request a new one."
+msgstr ""
+
+#: includes/Auth/VisitorIdentity.php:77
+msgid "Enter your name."
+msgstr ""
+
+#: includes/Auth/VisitorIdentity.php:87
+#: includes/Rest/TicketPublicController.php:271
+#: includes/Services/TicketForms.php:167
+msgid "Enter a valid email address."
+msgstr ""
+
+#: includes/Auth/VisitorIdentity.php:97
+msgid "Enter your email address."
+msgstr ""
+
+#: includes/Auth/VisitorIdentity.php:109
+msgid "Please agree before starting the chat."
+msgstr ""
+
+#: includes/Auth/VisitorIdentity.php:145
+msgid "We could not start your chat. Please try again."
+msgstr ""
+
+#: includes/Core/Cron.php:38
+msgid "Every five minutes"
+msgstr ""
+
+#. translators: 1: minimum WordPress version, 2: minimum PHP version
+#: includes/Core/Requirements.php:29
+#, php-format
+msgid "Softtara Live Chat needs WordPress %1$s or newer and PHP %2$s or newer."
+msgstr ""
+
+#: includes/Frontend/Frontend.php:140
+msgid "Turn on JavaScript to send a support request."
+msgstr ""
+
+#: includes/Frontend/Frontend.php:145
+msgid "Turn on JavaScript to see your support requests."
+msgstr ""
+
+#: includes/Frontend/Frontend.php:199
+msgid "Chat with us"
+msgstr ""
+
+#: includes/Frontend/Frontend.php:200
+msgid "Ask us anything. We reply here, and by email if you leave before we answer."
+msgstr ""
+
+#: includes/Frontend/Frontend.php:201
+msgid "Nobody is online right now. Leave a message and we will reply by email."
+msgstr ""
+
+#: includes/Frontend/Strings.php:18
+msgid "Open chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:19
+msgid "Close chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:20
+msgid "Someone is here now"
+msgstr ""
+
+#: includes/Frontend/Strings.php:21
+msgid "Away now. We reply by email."
+msgstr ""
+
+#. translators: %d: number of unread messages.
+#: includes/Frontend/Strings.php:23
+#, php-format
+msgid "New messages: %d"
+msgstr ""
+
+#: includes/Frontend/Strings.php:24
+msgid "Your name"
+msgstr ""
+
+#: includes/Frontend/Strings.php:25
+#: includes/Frontend/Strings.php:218
+#: includes/Frontend/Strings.php:716
+#: includes/Frontend/Strings.php:942
+#: includes/Privacy/PersonalData.php:120
+msgid "Email"
+msgstr ""
+
+#: includes/Frontend/Strings.php:26
+msgid "So we can reply if you leave the page."
+msgstr ""
+
+#: includes/Frontend/Strings.php:27
+msgid "Message"
+msgstr ""
+
+#: includes/Frontend/Strings.php:28
+msgid "Write a message"
+msgstr ""
+
+#: includes/Frontend/Strings.php:29
+msgid "Start chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:30
+msgid "Send message"
+msgstr ""
+
+#: includes/Frontend/Strings.php:31
+msgid "Send"
+msgstr ""
+
+#: includes/Frontend/Strings.php:32
+#: includes/Frontend/Strings.php:158
+#: includes/Frontend/Strings.php:919
+msgid "Attach files"
+msgstr ""
+
+#. translators: %s: file name.
+#. translators: %s: a date.
+#. translators: %s: field name.
+#: includes/Frontend/Strings.php:34
+#: includes/Frontend/Strings.php:160
+#: includes/Frontend/Strings.php:657
+#: includes/Frontend/Strings.php:711
+#: includes/Frontend/Strings.php:923
+#, php-format
+msgid "Remove %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:35
+#: includes/Frontend/Strings.php:163
+#: includes/Frontend/Strings.php:912
+msgid "Sending…"
+msgstr ""
+
+#. translators: %d: upload progress, 0 to 100.
+#: includes/Frontend/Strings.php:37
+#: includes/Frontend/Strings.php:914
+#, php-format
+msgid "Uploading %d%%"
+msgstr ""
+
+#: includes/Frontend/Strings.php:38
+#: includes/Frontend/Strings.php:164
+msgid "Not sent."
+msgstr ""
+
+#: includes/Frontend/Strings.php:39
+#: includes/Frontend/Strings.php:165
+msgid "Try again"
+msgstr ""
+
+#: includes/Frontend/Strings.php:40
+#: includes/Frontend/Strings.php:168
+msgid "Seen"
+msgstr ""
+
+#. translators: %s: name of the person typing.
+#. translators: %s: visitor's name or email.
+#: includes/Frontend/Strings.php:42
+#: includes/Frontend/Strings.php:170
+#, php-format
+msgid "%s is typing…"
+msgstr ""
+
+#: includes/Frontend/Strings.php:43
+msgid "Typing…"
+msgstr ""
+
+#. translators: %s: agent's name.
+#: includes/Frontend/Strings.php:45
+#, php-format
+msgid "%s joined the chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:46
+msgid "This chat was marked as resolved."
+msgstr ""
+
+#: includes/Frontend/Strings.php:47
+msgid "This chat has ended."
+msgstr ""
+
+#: includes/Frontend/Strings.php:48
+msgid "This chat was reopened."
+msgstr ""
+
+#. translators: %s: support request number, such as ST-7KQ2M9.
+#: includes/Frontend/Strings.php:50
+#, php-format
+msgid "We opened support request %s for this chat. Updates will come by email."
+msgstr ""
+
+#: includes/Frontend/Strings.php:51
+msgid "Your message is in. Someone will join shortly."
+msgstr ""
+
+#. translators: %s: the visitor's email address.
+#: includes/Frontend/Strings.php:53
+#, php-format
+msgid "Got it. We will reply to %s by email, and here if you come back."
+msgstr ""
+
+#: includes/Frontend/Strings.php:54
+msgid "Start a new chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:55
+msgid "Earlier chats"
+msgstr ""
+
+#: includes/Frontend/Strings.php:56
+msgid "Back"
+msgstr ""
+
+#: includes/Frontend/Strings.php:57
+#: includes/Frontend/Strings.php:200
+#: includes/Frontend/Strings.php:333
+#: includes/Frontend/Strings.php:358
+#: includes/Rest/SettingsController.php:231
+#: includes/Services/Tickets.php:45
+msgid "Open"
+msgstr ""
+
+#: includes/Frontend/Strings.php:58
+#: includes/Frontend/Strings.php:105
+msgid "Ended"
+msgstr ""
+
+#: includes/Frontend/Strings.php:59
+msgid "How was this chat?"
+msgstr ""
+
+#: includes/Frontend/Strings.php:61
+msgid "Very poor"
+msgstr ""
+
+#: includes/Frontend/Strings.php:62
+msgid "Poor"
+msgstr ""
+
+#: includes/Frontend/Strings.php:63
+msgid "Okay"
+msgstr ""
+
+#: includes/Frontend/Strings.php:64
+msgid "Good"
+msgstr ""
+
+#: includes/Frontend/Strings.php:65
+msgid "Excellent"
+msgstr ""
+
+#: includes/Frontend/Strings.php:67
+msgid "Anything we should know? (optional)"
+msgstr ""
+
+#: includes/Frontend/Strings.php:68
+msgid "Send rating"
+msgstr ""
+
+#: includes/Frontend/Strings.php:69
+msgid "Thanks. Your rating was sent."
+msgstr ""
+
+#: includes/Frontend/Strings.php:70
+msgid "Email me a copy"
+msgstr ""
+
+#. translators: %s: the visitor's email address.
+#: includes/Frontend/Strings.php:72
+#, php-format
+msgid "A copy was sent to %s."
+msgstr ""
+
+#: includes/Frontend/Strings.php:73
+#: includes/Frontend/Strings.php:266
+msgid "Connection lost. Retrying…"
+msgstr ""
+
+#: includes/Frontend/Strings.php:74
+#: includes/Frontend/Strings.php:265
+#: includes/Frontend/Strings.php:937
+msgid "That did not work. Try again."
+msgstr ""
+
+#. translators: 1: file name. 2: size limit in megabytes.
+#: includes/Frontend/Strings.php:76
+#: includes/Frontend/Strings.php:292
+#: includes/Frontend/Strings.php:925
+#, php-format
+msgid "%1$s is over the %2$d MB limit."
+msgstr ""
+
+#. translators: %s: file name.
+#: includes/Frontend/Strings.php:78
+#: includes/Frontend/Strings.php:294
+#: includes/Frontend/Strings.php:927
+#, php-format
+msgid "%s is not a file type we accept."
+msgstr ""
+
+#. translators: %d: most files allowed in one message.
+#: includes/Frontend/Strings.php:80
+#: includes/Frontend/Strings.php:296
+#: includes/Frontend/Strings.php:929
+#, php-format
+msgid "You can attach up to %d at a time."
+msgstr ""
+
+#: includes/Frontend/Strings.php:81
+#: includes/Frontend/Strings.php:290
+#: includes/Frontend/Strings.php:915
+msgid "Fill in this field."
+msgstr ""
+
+#: includes/Frontend/Strings.php:82
+#: includes/Frontend/Strings.php:971
+msgid "Enter an email address like name@example.com."
+msgstr ""
+
+#: includes/Frontend/Strings.php:83
+msgid "Add your email so we can reply."
+msgstr ""
+
+#: includes/Frontend/Strings.php:84
+msgid "Prefer a support request?"
+msgstr ""
+
+#: includes/Frontend/Strings.php:85
+msgid "See your support requests"
+msgstr ""
+
+#: includes/Frontend/Strings.php:86
+#: includes/Frontend/Strings.php:125
+#: includes/Frontend/Strings.php:962
+#: includes/Privacy/PersonalData.php:251
+msgid "You"
+msgstr ""
+
+#: includes/Frontend/Strings.php:87
+msgid "Attachment"
+msgstr ""
+
+#: includes/Frontend/Strings.php:88
+#: includes/Frontend/Strings.php:972
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/Frontend/Strings.php:89
+#: includes/Frontend/Strings.php:973
+msgid "I agree"
+msgstr ""
+
+#: includes/Frontend/Strings.php:90
+#: includes/Frontend/Strings.php:974
+msgid "Please agree to continue."
+msgstr ""
+
+#: includes/Frontend/Strings.php:91
+msgid "This is a preview: nothing is sent."
+msgstr ""
+
+#: includes/Frontend/Strings.php:101
+#: includes/Frontend/Strings.php:335
+msgid "Mine"
+msgstr ""
+
+#: includes/Frontend/Strings.php:102
+#: includes/Frontend/Strings.php:199
+msgid "Waiting"
+msgstr ""
+
+#: includes/Frontend/Strings.php:103
+#: includes/Frontend/Strings.php:337
+msgid "All open"
+msgstr ""
+
+#: includes/Frontend/Strings.php:104
+msgid "Unread"
+msgstr ""
+
+#: includes/Frontend/Strings.php:106
+#: includes/Frontend/Strings.php:204
+#: includes/Frontend/Strings.php:342
+#: includes/Frontend/Strings.php:364
+#: includes/Services/Tickets.php:51
+msgid "Spam"
+msgstr ""
+
+#: includes/Frontend/Strings.php:107
+msgid "Search chats"
+msgstr ""
+
+#: includes/Frontend/Strings.php:108
+msgid "Name, email, words or chat number"
+msgstr ""
+
+#: includes/Frontend/Strings.php:110
+msgid "No chats are assigned to you. Waiting chats appear under Waiting."
+msgstr ""
+
+#: includes/Frontend/Strings.php:111
+#: includes/Frontend/Strings.php:313
+msgid "Nobody is waiting."
+msgstr ""
+
+#: includes/Frontend/Strings.php:112
+msgid "No open chats."
+msgstr ""
+
+#: includes/Frontend/Strings.php:113
+msgid "You are all caught up."
+msgstr ""
+
+#: includes/Frontend/Strings.php:114
+msgid "No ended chats yet."
+msgstr ""
+
+#: includes/Frontend/Strings.php:115
+msgid "No spam."
+msgstr ""
+
+#: includes/Frontend/Strings.php:116
+msgid "No chats match that search."
+msgstr ""
+
+#: includes/Frontend/Strings.php:118
+msgid "Show more"
+msgstr ""
+
+#: includes/Frontend/Strings.php:119
+msgid "Choose a chat from the list to read and reply."
+msgstr ""
+
+#: includes/Frontend/Strings.php:120
+#: includes/Frontend/Strings.php:212
+#: includes/Services/ChatTicketLinks.php:194
+#: includes/Services/Messages.php:334
+msgid "Visitor"
+msgstr ""
+
+#. translators: %s: how long the visitor has waited, such as 3m or 1h 5m.
+#: includes/Frontend/Strings.php:122
+#, php-format
+msgid "Waiting %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:123
+msgid "Left while nobody was online"
+msgstr ""
+
+#: includes/Frontend/Strings.php:124
+#: includes/Frontend/Strings.php:336
+#: includes/Frontend/Strings.php:415
+msgid "Unassigned"
+msgstr ""
+
+#: includes/Frontend/Strings.php:126
+msgid "Your status"
+msgstr ""
+
+#: includes/Frontend/Strings.php:127
+msgid "Online"
+msgstr ""
+
+#: includes/Frontend/Strings.php:128
+msgid "Away"
+msgstr ""
+
+#: includes/Frontend/Strings.php:129
+msgid "Offline"
+msgstr ""
+
+#: includes/Frontend/Strings.php:130
+msgid "You can read chats but are not set up as an agent, so chats are not routed to you."
+msgstr ""
+
+#: includes/Frontend/Strings.php:131
+msgid "Desktop alerts on"
+msgstr ""
+
+#: includes/Frontend/Strings.php:132
+msgid "Turn on desktop alerts"
+msgstr ""
+
+#: includes/Frontend/Strings.php:133
+msgid "Desktop alerts are blocked in this browser’s site settings."
+msgstr ""
+
+#. translators: %s: visitor's name or email.
+#: includes/Frontend/Strings.php:135
+#, php-format
+msgid "New chat from %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:136
+msgid "Sound on"
+msgstr ""
+
+#: includes/Frontend/Strings.php:138
+msgid "Manage"
+msgstr ""
+
+#: includes/Frontend/Strings.php:139
+#: includes/Privacy/PersonalData.php:179
+#: includes/Privacy/PersonalData.php:228
+msgid "Messages"
+msgstr ""
+
+#: includes/Frontend/Strings.php:140
+msgid "Conversation"
+msgstr ""
+
+#: includes/Frontend/Strings.php:141
+msgid "Show chats for team"
+msgstr ""
+
+#: includes/Frontend/Strings.php:142
+#: includes/Frontend/Strings.php:761
+msgid "All teams"
+msgstr ""
+
+#: includes/Frontend/Strings.php:143
+msgid "Email the visitor a copy"
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/Frontend/Strings.php:145
+#, php-format
+msgid "Sent to %s."
+msgstr ""
+
+#: includes/Frontend/Strings.php:146
+msgid "Category"
+msgstr ""
+
+#: includes/Frontend/Strings.php:147
+msgid "Optional, for grouping, such as Shipping or Refunds."
+msgstr ""
+
+#: includes/Frontend/Strings.php:148
+msgid "Sound off"
+msgstr ""
+
+#. translators: %s: visitor's name or email.
+#: includes/Frontend/Strings.php:150
+#, php-format
+msgid "%s replied"
+msgstr ""
+
+#: includes/Frontend/Strings.php:151
+msgid "Reply"
+msgstr ""
+
+#: includes/Frontend/Strings.php:152
+msgid "Private note"
+msgstr ""
+
+#: includes/Frontend/Strings.php:153
+msgid "Write a reply. Type / for saved replies."
+msgstr ""
+
+#: includes/Frontend/Strings.php:154
+msgid "Write a note for your team."
+msgstr ""
+
+#: includes/Frontend/Strings.php:155
+msgid "Only your team can see this."
+msgstr ""
+
+#: includes/Frontend/Strings.php:156
+#: includes/Frontend/Strings.php:958
+msgid "Send reply"
+msgstr ""
+
+#: includes/Frontend/Strings.php:157
+msgid "Add note"
+msgstr ""
+
+#: includes/Frontend/Strings.php:161
+msgid "Insert a saved reply"
+msgstr ""
+
+#: includes/Frontend/Strings.php:162
+msgid "No saved replies match."
+msgstr ""
+
+#. translators: %s: agent's name.
+#: includes/Frontend/Strings.php:167
+#, php-format
+msgid "Private note by %s"
+msgstr ""
+
+#. translators: %s: another agent's name.
+#: includes/Frontend/Strings.php:172
+#, php-format
+msgid "%s is also writing…"
+msgstr ""
+
+#: includes/Frontend/Strings.php:173
+msgid "Show earlier messages"
+msgstr ""
+
+#. translators: %s: agent's name.
+#: includes/Frontend/Strings.php:176
+#, php-format
+msgid "%s joined"
+msgstr ""
+
+#. translators: %s: agent's name.
+#: includes/Frontend/Strings.php:178
+#, php-format
+msgid "%s took the chat"
+msgstr ""
+
+#. translators: %s: agent's name.
+#: includes/Frontend/Strings.php:180
+#: includes/Frontend/Strings.php:412
+#, php-format
+msgid "Assigned to %s automatically"
+msgstr ""
+
+#. translators: %s: agent's name.
+#: includes/Frontend/Strings.php:182
+#: includes/Frontend/Strings.php:414
+#, php-format
+msgid "Assigned to %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:183
+msgid "Returned to the waiting list"
+msgstr ""
+
+#: includes/Frontend/Strings.php:184
+#: includes/Frontend/Strings.php:416
+msgid "Moved to another team"
+msgstr ""
+
+#. translators: %s: new status, such as Resolved.
+#: includes/Frontend/Strings.php:186
+#: includes/Frontend/Strings.php:418
+#: includes/Frontend/Strings.php:965
+#, php-format
+msgid "Status changed to %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:187
+msgid "Marked as resolved"
+msgstr ""
+
+#: includes/Frontend/Strings.php:188
+#: includes/Frontend/Strings.php:203
+#: includes/Frontend/Strings.php:341
+#: includes/Frontend/Strings.php:363
+#: includes/Frontend/Strings.php:651
+#: includes/Services/Tickets.php:50
+msgid "Closed"
+msgstr ""
+
+#: includes/Frontend/Strings.php:189
+#: includes/Frontend/Strings.php:419
+#: includes/Frontend/Strings.php:812
+msgid "Reopened"
+msgstr ""
+
+#. translators: %s: support request number, such as ST-7KQ2M9.
+#: includes/Frontend/Strings.php:191
+#, php-format
+msgid "Support request %s created from this chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:192
+msgid "Linked to a support request"
+msgstr ""
+
+#. translators: %d: rating from 1 to 5.
+#: includes/Frontend/Strings.php:194
+#, php-format
+msgid "Visitor rated the chat %d out of 5"
+msgstr ""
+
+#. translators: %s: agent's name.
+#: includes/Frontend/Strings.php:196
+#, php-format
+msgid "%s emailed the visitor a copy of the chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:201
+#: includes/Frontend/Strings.php:235
+msgid "Waiting on visitor"
+msgstr ""
+
+#: includes/Frontend/Strings.php:202
+#: includes/Frontend/Strings.php:340
+#: includes/Frontend/Strings.php:362
+#: includes/Frontend/Strings.php:853
+#: includes/Frontend/Strings.php:871
+#: includes/Rest/ReportsController.php:171
+#: includes/Rest/ReportsController.php:213
+#: includes/Services/Tickets.php:49
+msgid "Resolved"
+msgstr ""
+
+#: includes/Frontend/Strings.php:207
+#: includes/Frontend/Strings.php:626
+#: includes/Services/Tickets.php:57
+msgid "Low"
+msgstr ""
+
+#: includes/Frontend/Strings.php:208
+#: includes/Frontend/Strings.php:627
+#: includes/Rest/SettingsController.php:238
+#: includes/Services/Tickets.php:58
+msgid "Normal"
+msgstr ""
+
+#: includes/Frontend/Strings.php:209
+#: includes/Frontend/Strings.php:628
+#: includes/Services/Tickets.php:59
+msgid "High"
+msgstr ""
+
+#: includes/Frontend/Strings.php:210
+#: includes/Frontend/Strings.php:629
+#: includes/Services/Tickets.php:60
+msgid "Urgent"
+msgstr ""
+
+#: includes/Frontend/Strings.php:213
+msgid "Where they are"
+msgstr ""
+
+#: includes/Frontend/Strings.php:214
+msgid "Handling"
+msgstr ""
+
+#: includes/Frontend/Strings.php:215
+msgid "Tags"
+msgstr ""
+
+#: includes/Frontend/Strings.php:216
+#: includes/Privacy/PersonalData.php:233
+msgid "Support requests"
+msgstr ""
+
+#: includes/Frontend/Strings.php:217
+#: includes/Frontend/Strings.php:869
+#: includes/Privacy/PersonalData.php:175
+#: includes/Rest/ReportsController.php:171
+msgid "Rating"
+msgstr ""
+
+#: includes/Frontend/Strings.php:219
+msgid "Local time"
+msgstr ""
+
+#: includes/Frontend/Strings.php:220
+#: includes/Privacy/PersonalData.php:124
+msgid "Language"
+msgstr ""
+
+#: includes/Frontend/Strings.php:221
+#: includes/Privacy/PersonalData.php:132
+msgid "First seen"
+msgstr ""
+
+#: includes/Frontend/Strings.php:222
+#: includes/Privacy/PersonalData.php:163
+#: includes/Rest/ReportsController.php:171
+msgid "Page"
+msgstr ""
+
+#: includes/Frontend/Strings.php:223
+msgid "Came from"
+msgstr ""
+
+#: includes/Frontend/Strings.php:224
+#: includes/Privacy/PersonalData.php:167
+msgid "Device"
+msgstr ""
+
+#: includes/Frontend/Strings.php:225
+#: includes/Privacy/PersonalData.php:171
+msgid "IP address"
+msgstr ""
+
+#: includes/Frontend/Strings.php:226
+msgid "Assigned to"
+msgstr ""
+
+#: includes/Frontend/Strings.php:228
+msgid "No team"
+msgstr ""
+
+#: includes/Frontend/Strings.php:229
+#: includes/Privacy/PersonalData.php:216
+#: includes/Rest/ReportsController.php:171
+#: includes/Rest/ReportsController.php:213
+msgid "Status"
+msgstr ""
+
+#: includes/Frontend/Strings.php:230
+#: includes/Frontend/Strings.php:350
+#: includes/Frontend/Strings.php:638
+#: includes/Frontend/Strings.php:722
+#: includes/Frontend/Strings.php:731
+#: includes/Rest/ReportsController.php:213
+msgid "Priority"
+msgstr ""
+
+#: includes/Frontend/Strings.php:231
+msgid "Take this chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:232
+msgid "Join"
+msgstr ""
+
+#: includes/Frontend/Strings.php:233
+msgid "Leave"
+msgstr ""
+
+#: includes/Frontend/Strings.php:234
+msgid "Return to waiting list"
+msgstr ""
+
+#: includes/Frontend/Strings.php:236
+msgid "Resolve"
+msgstr ""
+
+#: includes/Frontend/Strings.php:237
+msgid "Close"
+msgstr ""
+
+#: includes/Frontend/Strings.php:238
+msgid "Reopen"
+msgstr ""
+
+#: includes/Frontend/Strings.php:239
+msgid "Mark as spam"
+msgstr ""
+
+#: includes/Frontend/Strings.php:240
+msgid "Not spam"
+msgstr ""
+
+#: includes/Frontend/Strings.php:241
+msgid "Delete chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:242
+msgid "Delete this chat, its messages and files permanently? This cannot be undone."
+msgstr ""
+
+#: includes/Frontend/Strings.php:243
+msgid "Add a tag"
+msgstr ""
+
+#. translators: %s: tag name.
+#: includes/Frontend/Strings.php:245
+#, php-format
+msgid "Remove tag %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:246
+msgid "Create support request"
+msgstr ""
+
+#: includes/Frontend/Strings.php:247
+msgid "Create a support request from this chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:248
+msgid "Visitor and agent messages are copied in. Private notes are not."
+msgstr ""
+
+#: includes/Frontend/Strings.php:249
+#: includes/Frontend/Strings.php:684
+#: includes/Privacy/PersonalData.php:200
+#: includes/Rest/ReportsController.php:213
+msgid "Subject"
+msgstr ""
+
+#: includes/Frontend/Strings.php:250
+msgid "Email the visitor a link to follow it"
+msgstr ""
+
+#: includes/Frontend/Strings.php:251
+msgid "Create request"
+msgstr ""
+
+#: includes/Frontend/Strings.php:252
+msgid "Cancel"
+msgstr ""
+
+#: includes/Frontend/Strings.php:253
+msgid "Link an existing request"
+msgstr ""
+
+#: includes/Frontend/Strings.php:254
+#: includes/Privacy/PersonalData.php:196
+msgid "Request number"
+msgstr ""
+
+#: includes/Frontend/Strings.php:255
+msgid "Link"
+msgstr ""
+
+#. translators: %s: support request number.
+#: includes/Frontend/Strings.php:257
+#, php-format
+msgid "Unlink %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:258
+msgid "Unlink"
+msgstr ""
+
+#: includes/Frontend/Strings.php:259
+msgid "None linked."
+msgstr ""
+
+#: includes/Frontend/Strings.php:260
+msgid "The visitor gave no email, so a support request cannot be created."
+msgstr ""
+
+#: includes/Frontend/Strings.php:261
+msgid "Not rated"
+msgstr ""
+
+#. translators: %d: rating from 1 to 5.
+#. translators: %d: stars from 1 to 5.
+#: includes/Frontend/Strings.php:263
+#: includes/Frontend/Strings.php:850
+#, php-format
+msgid "%d out of 5"
+msgstr ""
+
+#: includes/Frontend/Strings.php:264
+msgid "Back to list"
+msgstr ""
+
+#: includes/Frontend/Strings.php:267
+msgid "Saved"
+msgstr ""
+
+#: includes/Frontend/Strings.php:268
+msgid "New saved reply"
+msgstr ""
+
+#: includes/Frontend/Strings.php:269
+msgid "Edit saved reply"
+msgstr ""
+
+#: includes/Frontend/Strings.php:270
+#: includes/Privacy/PersonalData.php:116
+msgid "Name"
+msgstr ""
+
+#: includes/Frontend/Strings.php:271
+msgid "Shortcut"
+msgstr ""
+
+#: includes/Frontend/Strings.php:272
+msgid "Type / and this word in a reply to insert it, like /refund."
+msgstr ""
+
+#: includes/Frontend/Strings.php:273
+#: includes/Frontend/Strings.php:685
+msgid "Text"
+msgstr ""
+
+#. translators: %s: list of placeholders such as {visitor_name}.
+#: includes/Frontend/Strings.php:275
+#, php-format
+msgid "You can use %s."
+msgstr ""
+
+#: includes/Frontend/Strings.php:276
+msgid "Who can use it"
+msgstr ""
+
+#: includes/Frontend/Strings.php:278
+msgid "Only me"
+msgstr ""
+
+#: includes/Frontend/Strings.php:279
+msgid "One team"
+msgstr ""
+
+#: includes/Frontend/Strings.php:280
+msgid "Everyone"
+msgstr ""
+
+#: includes/Frontend/Strings.php:282
+msgid "Save reply"
+msgstr ""
+
+#: includes/Frontend/Strings.php:283
+#: includes/Frontend/Strings.php:464
+msgid "Edit"
+msgstr ""
+
+#: includes/Frontend/Strings.php:284
+#: includes/Frontend/Strings.php:490
+#: includes/Frontend/Strings.php:735
+msgid "Delete"
+msgstr ""
+
+#. translators: %s: name of the saved reply.
+#: includes/Frontend/Strings.php:286
+#, php-format
+msgid "Delete the saved reply \"%s\"?"
+msgstr ""
+
+#. translators: %d: how many times the saved reply was used.
+#: includes/Frontend/Strings.php:288
+#, php-format
+msgid "Used: %d"
+msgstr ""
+
+#: includes/Frontend/Strings.php:289
+msgid "No saved replies yet. Save the answers you give most often, then insert them with / while chatting."
+msgstr ""
+
+#: includes/Frontend/Strings.php:309
+msgid "Chats waiting"
+msgstr ""
+
+#: includes/Frontend/Strings.php:310
+msgid "Your open chats"
+msgstr ""
+
+#: includes/Frontend/Strings.php:311
+msgid "Open chats"
+msgstr ""
+
+#: includes/Frontend/Strings.php:312
+msgid "Waiting longest"
+msgstr ""
+
+#: includes/Frontend/Strings.php:314
+msgid "Today"
+msgstr ""
+
+#. translators: %d: number of chats started today.
+#: includes/Frontend/Strings.php:316
+#, php-format
+msgid "Chats started: %d"
+msgstr ""
+
+#. translators: %d: number of chats resolved today.
+#: includes/Frontend/Strings.php:318
+#, php-format
+msgid "Resolved: %d"
+msgstr ""
+
+#. translators: %s: a duration, such as 2 min.
+#: includes/Frontend/Strings.php:320
+#, php-format
+msgid "Average first reply: %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:321
+msgid "No replies yet"
+msgstr ""
+
+#: includes/Frontend/Strings.php:322
+msgid "Unassigned requests"
+msgstr ""
+
+#: includes/Frontend/Strings.php:323
+#: includes/Frontend/Strings.php:946
+msgid "Your requests"
+msgstr ""
+
+#: includes/Frontend/Strings.php:324
+#: includes/Frontend/Strings.php:338
+msgid "Overdue"
+msgstr ""
+
+#: includes/Frontend/Strings.php:325
+msgid "Requests needing attention"
+msgstr ""
+
+#: includes/Frontend/Strings.php:326
+msgid "Nothing is overdue or due soon."
+msgstr ""
+
+#: includes/Frontend/Strings.php:327
+msgid "Online now"
+msgstr ""
+
+#: includes/Frontend/Strings.php:328
+msgid "Nobody is online. New chats are saved as messages and emailed."
+msgstr ""
+
+#. translators: 1: chats the agent has now. 2: most chats allowed at once.
+#: includes/Frontend/Strings.php:330
+#, php-format
+msgid "Chats: %1$d of %2$d"
+msgstr ""
+
+#. translators: %d: chats the agent has now.
+#: includes/Frontend/Strings.php:332
+#, php-format
+msgid "Chats: %d"
+msgstr ""
+
+#: includes/Frontend/Strings.php:339
+#: includes/Frontend/Strings.php:360
+msgid "Waiting on customer"
+msgstr ""
+
+#: includes/Frontend/Strings.php:343
+msgid "Number, subject, name, email or words"
+msgstr ""
+
+#: includes/Frontend/Strings.php:344
+msgid "No requests here."
+msgstr ""
+
+#: includes/Frontend/Strings.php:345
+msgid "Choose a request from the list."
+msgstr ""
+
+#: includes/Frontend/Strings.php:346
+msgid "Sort"
+msgstr ""
+
+#: includes/Frontend/Strings.php:348
+msgid "Recently updated"
+msgstr ""
+
+#: includes/Frontend/Strings.php:349
+msgid "Due soonest"
+msgstr ""
+
+#: includes/Frontend/Strings.php:351
+msgid "Newest"
+msgstr ""
+
+#: includes/Frontend/Strings.php:352
+msgid "Oldest"
+msgstr ""
+
+#: includes/Frontend/Strings.php:354
+msgid "All topics"
+msgstr ""
+
+#: includes/Frontend/Strings.php:355
+msgid "Any priority"
+msgstr ""
+
+#: includes/Frontend/Strings.php:357
+#: includes/Services/Tickets.php:44
+msgid "New"
+msgstr ""
+
+#: includes/Frontend/Strings.php:359
+#: includes/Services/Tickets.php:46
+msgid "In progress"
+msgstr ""
+
+#: includes/Frontend/Strings.php:361
+#: includes/Services/Tickets.php:48
+msgid "On hold"
+msgstr ""
+
+#. translators: %s: when the target is due, such as in 3 hours.
+#. translators: %s: when the target is due, such as in 20 minutes.
+#: includes/Frontend/Strings.php:368
+#: includes/Frontend/Strings.php:370
+#, php-format
+msgid "due %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:371
+msgid "overdue"
+msgstr ""
+
+#: includes/Frontend/Strings.php:372
+#: includes/Rest/ReportsController.php:221
+msgid "met"
+msgstr ""
+
+#: includes/Frontend/Strings.php:373
+#: includes/Rest/ReportsController.php:221
+msgid "missed"
+msgstr ""
+
+#: includes/Frontend/Strings.php:374
+msgid "paused while waiting on customer"
+msgstr ""
+
+#: includes/Frontend/Strings.php:376
+#: includes/Frontend/Strings.php:771
+#: includes/Frontend/Strings.php:807
+#: includes/Frontend/Strings.php:868
+msgid "First reply"
+msgstr ""
+
+#: includes/Frontend/Strings.php:377
+msgid "Resolution"
+msgstr ""
+
+#: includes/Frontend/Strings.php:378
+msgid "Requester"
+msgstr ""
+
+#: includes/Frontend/Strings.php:379
+msgid "Details"
+msgstr ""
+
+#: includes/Frontend/Strings.php:380
+msgid "Targets"
+msgstr ""
+
+#: includes/Frontend/Strings.php:381
+msgid "Form answers"
+msgstr ""
+
+#: includes/Frontend/Strings.php:382
+msgid "Following"
+msgstr ""
+
+#: includes/Frontend/Strings.php:384
+msgid "History"
+msgstr ""
+
+#: includes/Frontend/Strings.php:385
+#: includes/Frontend/Strings.php:721
+#: includes/Rest/ReportsController.php:213
+msgid "Topic"
+msgstr ""
+
+#: includes/Frontend/Strings.php:386
+#: includes/Frontend/Strings.php:857
+msgid "No topic"
+msgstr ""
+
+#: includes/Frontend/Strings.php:387
+msgid "Follow"
+msgstr ""
+
+#: includes/Frontend/Strings.php:388
+msgid "Stop following"
+msgstr ""
+
+#: includes/Frontend/Strings.php:389
+msgid "Nobody else is following."
+msgstr ""
+
+#: includes/Frontend/Strings.php:390
+msgid "No linked chats."
+msgstr ""
+
+#. translators: %d: chat number.
+#: includes/Frontend/Strings.php:392
+#, php-format
+msgid "Chat #%d"
+msgstr ""
+
+#: includes/Frontend/Strings.php:393
+#: includes/Rest/ReportsController.php:213
+msgid "Came in by"
+msgstr ""
+
+#: includes/Frontend/Strings.php:395
+msgid "support form"
+msgstr ""
+
+#: includes/Frontend/Strings.php:396
+msgid "customer portal"
+msgstr ""
+
+#: includes/Frontend/Strings.php:397
+msgid "chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:398
+msgid "created by staff"
+msgstr ""
+
+#. translators: %d: how many times the request was reopened.
+#: includes/Frontend/Strings.php:401
+#, php-format
+msgid "Times reopened: %d"
+msgstr ""
+
+#: includes/Frontend/Strings.php:402
+#: includes/Rest/ReportsController.php:213
+msgid "Request"
+msgstr ""
+
+#: includes/Frontend/Strings.php:403
+msgid "Reply to customer"
+msgstr ""
+
+#: includes/Frontend/Strings.php:404
+msgid "The customer gets this by email."
+msgstr ""
+
+#: includes/Frontend/Strings.php:405
+msgid "Reopen the request to reply. You can still add notes."
+msgstr ""
+
+#: includes/Frontend/Strings.php:406
+msgid "Delete request"
+msgstr ""
+
+#: includes/Frontend/Strings.php:407
+msgid "Delete this request, its replies and files permanently? This cannot be undone."
+msgstr ""
+
+#. translators: %s: agent's name.
+#: includes/Frontend/Strings.php:410
+#, php-format
+msgid "%s took the request"
+msgstr ""
+
+#. translators: %s: new priority, such as Urgent.
+#: includes/Frontend/Strings.php:421
+#, php-format
+msgid "Priority changed to %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:422
+msgid "Topic changed"
+msgstr ""
+
+#: includes/Frontend/Strings.php:423
+msgid "A target was missed"
+msgstr ""
+
+#. translators: %s: chat number.
+#: includes/Frontend/Strings.php:425
+#, php-format
+msgid "Created from chat #%s"
+msgstr ""
+
+#. translators: %s: chat number.
+#: includes/Frontend/Strings.php:427
+#, php-format
+msgid "Chat #%s linked"
+msgstr ""
+
+#: includes/Frontend/Strings.php:429
+#: includes/Frontend/Strings.php:945
+msgid "New request"
+msgstr ""
+
+#: includes/Frontend/Strings.php:430
+msgid "Create a request for a customer"
+msgstr ""
+
+#: includes/Frontend/Strings.php:431
+msgid "Customer name"
+msgstr ""
+
+#: includes/Frontend/Strings.php:432
+msgid "Customer email"
+msgstr ""
+
+#: includes/Frontend/Strings.php:433
+msgid "What they need"
+msgstr ""
+
+#: includes/Frontend/Strings.php:434
+msgid "Email the customer a link to follow it"
+msgstr ""
+
+#: includes/Frontend/Strings.php:436
+msgid "Search by name or email"
+msgstr ""
+
+#: includes/Frontend/Strings.php:437
+msgid "No contacts match."
+msgstr ""
+
+#: includes/Frontend/Strings.php:438
+msgid "Choose a contact to see their chats and requests."
+msgstr ""
+
+#. translators: 1: number of chats. 2: number of support requests.
+#: includes/Frontend/Strings.php:440
+#, php-format
+msgid "Chats: %1$d, requests: %2$d"
+msgstr ""
+
+#: includes/Frontend/Strings.php:441
+msgid "Email confirmed through a link"
+msgstr ""
+
+#: includes/Frontend/Strings.php:442
+msgid "Email typed by the visitor, not confirmed"
+msgstr ""
+
+#: includes/Frontend/Strings.php:443
+#: includes/Privacy/PersonalData.php:136
+msgid "Last seen"
+msgstr ""
+
+#: includes/Frontend/Strings.php:444
+#: includes/Privacy/PersonalData.php:128
+msgid "Time zone"
+msgstr ""
+
+#: includes/Frontend/Strings.php:445
+msgid "WordPress account"
+msgstr ""
+
+#: includes/Frontend/Strings.php:446
+msgid "None."
+msgstr ""
+
+#: includes/Frontend/Strings.php:447
+msgid "Their chats and requests"
+msgstr ""
+
+#: includes/Frontend/Strings.php:449
+#: includes/Frontend/Strings.php:768
+#: includes/Frontend/Strings.php:880
+msgid "Agents"
+msgstr ""
+
+#: includes/Frontend/Strings.php:450
+msgid "Teams"
+msgstr ""
+
+#: includes/Frontend/Strings.php:451
+msgid "Add an agent"
+msgstr ""
+
+#: includes/Frontend/Strings.php:452
+msgid "Find a WordPress user by name or email"
+msgstr ""
+
+#: includes/Frontend/Strings.php:453
+msgid "already an agent"
+msgstr ""
+
+#: includes/Frontend/Strings.php:454
+msgid "Add"
+msgstr ""
+
+#: includes/Frontend/Strings.php:455
+msgid "Role"
+msgstr ""
+
+#: includes/Frontend/Strings.php:456
+msgid "Active"
+msgstr ""
+
+#: includes/Frontend/Strings.php:457
+msgid "Paused"
+msgstr ""
+
+#: includes/Frontend/Strings.php:458
+msgid "Chats at once"
+msgstr ""
+
+#: includes/Frontend/Strings.php:459
+msgid "Open requests at most"
+msgstr ""
+
+#: includes/Frontend/Strings.php:460
+msgid "0 means no limit."
+msgstr ""
+
+#: includes/Frontend/Strings.php:461
+msgid "Remove"
+msgstr ""
+
+#. translators: %s: agent's name.
+#: includes/Frontend/Strings.php:463
+#, php-format
+msgid "Remove %s as an agent? Their open chats and requests go back to the waiting list. Their WordPress account is not touched."
+msgstr ""
+
+#. translators: %s: agent's name.
+#: includes/Frontend/Strings.php:466
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:467
+msgid "Name shown to customers"
+msgstr ""
+
+#: includes/Frontend/Strings.php:468
+msgid "Adjust permissions"
+msgstr ""
+
+#: includes/Frontend/Strings.php:469
+msgid "From role"
+msgstr ""
+
+#: includes/Frontend/Strings.php:470
+msgid "Allow"
+msgstr ""
+
+#: includes/Frontend/Strings.php:471
+msgid "Deny"
+msgstr ""
+
+#: includes/Frontend/Strings.php:472
+#: includes/Frontend/Strings.php:659
+msgid "Save changes"
+msgstr ""
+
+#: includes/Frontend/Strings.php:473
+msgid "Team name"
+msgstr ""
+
+#: includes/Frontend/Strings.php:474
+msgid "Create team"
+msgstr ""
+
+#: includes/Frontend/Strings.php:475
+msgid "New chats and requests"
+msgstr ""
+
+#: includes/Frontend/Strings.php:477
+msgid "Use the site setting"
+msgstr ""
+
+#: includes/Frontend/Strings.php:478
+msgid "Give to the least busy member"
+msgstr ""
+
+#: includes/Frontend/Strings.php:479
+msgid "Take turns"
+msgstr ""
+
+#: includes/Frontend/Strings.php:480
+msgid "Wait for someone to take them"
+msgstr ""
+
+#: includes/Frontend/Strings.php:482
+msgid "Members"
+msgstr ""
+
+#: includes/Frontend/Strings.php:483
+msgid "Add a member"
+msgstr ""
+
+#: includes/Frontend/Strings.php:484
+msgid "No members yet."
+msgstr ""
+
+#. translators: %s: agent's name.
+#: includes/Frontend/Strings.php:486
+#, php-format
+msgid "Remove %s from the team"
+msgstr ""
+
+#: includes/Frontend/Strings.php:487
+#: includes/Frontend/Strings.php:733
+msgid "Archive"
+msgstr ""
+
+#: includes/Frontend/Strings.php:488
+#: includes/Frontend/Strings.php:734
+msgid "Restore"
+msgstr ""
+
+#: includes/Frontend/Strings.php:489
+msgid "Archived"
+msgstr ""
+
+#. translators: %s: team name.
+#: includes/Frontend/Strings.php:492
+#, php-format
+msgid "Delete the team %s? Its chats and requests stay, without a team."
+msgstr ""
+
+#: includes/Frontend/Strings.php:493
+msgid "No teams yet. Teams let you route chats and requests to the right people."
+msgstr ""
+
+#: includes/Frontend/Strings.php:496
+msgid "You are not set up as an agent, so there is nothing to set here."
+msgstr ""
+
+#: includes/Frontend/Strings.php:497
+msgid "Email me when"
+msgstr ""
+
+#: includes/Frontend/Strings.php:499
+msgid "a chat or request is assigned to me"
+msgstr ""
+
+#: includes/Frontend/Strings.php:500
+msgid "a visitor replies while I am away"
+msgstr ""
+
+#: includes/Frontend/Strings.php:501
+msgid "a new request arrives for my team"
+msgstr ""
+
+#: includes/Frontend/Strings.php:502
+msgid "a customer replies to my request"
+msgstr ""
+
+#: includes/Frontend/Strings.php:503
+msgid "a request is close to or past its target"
+msgstr ""
+
+#. translators: 1: chats allowed at once, or "no limit". 2: open requests allowed, or "no limit".
+#: includes/Frontend/Strings.php:506
+#, php-format
+msgid "Your limits are set by a manager. Chats at once: %1$s. Open requests: %2$s."
+msgstr ""
+
+#: includes/Frontend/Strings.php:507
+msgid "no limit"
+msgstr ""
+
+#: includes/Frontend/Strings.php:508
+msgid "Save settings"
+msgstr ""
+
+#: includes/Frontend/Strings.php:522
+msgid "Chat widget"
+msgstr ""
+
+#: includes/Frontend/Strings.php:524
+#: includes/Frontend/Strings.php:767
+#: includes/Frontend/Strings.php:870
+#: includes/Frontend/Strings.php:879
+msgid "Requests"
+msgstr ""
+
+#: includes/Frontend/Strings.php:525
+msgid "Targets and hours"
+msgstr ""
+
+#: includes/Frontend/Strings.php:526
+msgid "Files"
+msgstr ""
+
+#: includes/Frontend/Strings.php:527
+msgid "Emails"
+msgstr ""
+
+#: includes/Frontend/Strings.php:528
+msgid "Request form"
+msgstr ""
+
+#: includes/Frontend/Strings.php:529
+msgid "Privacy"
+msgstr ""
+
+#: includes/Frontend/Strings.php:540
+msgid "Show the chat widget"
+msgstr ""
+
+#: includes/Frontend/Strings.php:541
+msgid "Accept new chats"
+msgstr ""
+
+#: includes/Frontend/Strings.php:541
+msgid "Turn off to stop new chats everywhere. Agents can still answer open ones."
+msgstr ""
+
+#: includes/Frontend/Strings.php:542
+msgid "Where it appears"
+msgstr ""
+
+#: includes/Frontend/Strings.php:542
+msgid "With \"only where I add it\", put [softtara_live_chat] on the pages you want. The shortcode also works on any page with the other choices."
+msgstr ""
+
+#: includes/Frontend/Strings.php:543
+msgid "Show on these kinds of content"
+msgstr ""
+
+#: includes/Frontend/Strings.php:543
+msgid "Used with \"on selected kinds of content\". A static front page counts as a page."
+msgstr ""
+
+#: includes/Frontend/Strings.php:544
+msgid "Never show on these pages"
+msgstr ""
+
+#: includes/Frontend/Strings.php:544
+msgid "For example a checkout or a page where chat would distract."
+msgstr ""
+
+#: includes/Frontend/Strings.php:545
+msgid "Distance from the side"
+msgstr ""
+
+#: includes/Frontend/Strings.php:545
+msgid "Move it away from other buttons in that corner, such as a cookie notice."
+msgstr ""
+
+#: includes/Frontend/Strings.php:546
+msgid "Distance from the bottom"
+msgstr ""
+
+#: includes/Frontend/Strings.php:547
+msgid "Brand name"
+msgstr ""
+
+#: includes/Frontend/Strings.php:547
+msgid "Shown under the title, such as your company or team name. Optional."
+msgstr ""
+
+#: includes/Frontend/Strings.php:548
+msgid "Welcome heading"
+msgstr ""
+
+#: includes/Frontend/Strings.php:548
+msgid "A short heading above the greeting, such as \"Hi there\". Optional."
+msgstr ""
+
+#: includes/Frontend/Strings.php:549
+msgid "Play a soft sound for visitors when a reply arrives"
+msgstr ""
+
+#: includes/Frontend/Strings.php:549
+msgid "Only while the chat is minimised or the visitor is on another tab. Off by default."
+msgstr ""
+
+#: includes/Frontend/Strings.php:550
+msgid "Agents hear a sound for new chats and replies"
+msgstr ""
+
+#: includes/Frontend/Strings.php:550
+msgid "The starting setting; each agent can switch it on or off for themselves."
+msgstr ""
+
+#: includes/Frontend/Strings.php:551
+msgid "Visitors can email themselves a copy of their chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:551
+msgid "Sent only to the address they gave, never with private notes."
+msgstr ""
+
+#: includes/Frontend/Strings.php:552
+msgid "Check for new messages every"
+msgstr ""
+
+#: includes/Frontend/Strings.php:552
+msgid "While a chat is open. Shorter feels quicker but adds load to your server. Checks slow down automatically when nothing is happening."
+msgstr ""
+
+#: includes/Frontend/Strings.php:552
+#: includes/Frontend/Strings.php:569
+msgid "seconds"
+msgstr ""
+
+#: includes/Frontend/Strings.php:553
+msgid "Only signed-in customers can send requests"
+msgstr ""
+
+#: includes/Frontend/Strings.php:553
+msgid "Guests see a sign-in link instead of the form. Links already emailed keep working."
+msgstr ""
+
+#: includes/Frontend/Strings.php:554
+msgid "Corner of the screen"
+msgstr ""
+
+#: includes/Frontend/Strings.php:555
+msgid "Accent colour"
+msgstr ""
+
+#: includes/Frontend/Strings.php:555
+msgid "Used for the button and your messages. Text colour is chosen automatically for readability."
+msgstr ""
+
+#: includes/Frontend/Strings.php:556
+msgid "Button and window title"
+msgstr ""
+
+#: includes/Frontend/Strings.php:556
+msgid "Leave empty for \"Chat with us\"."
+msgstr ""
+
+#: includes/Frontend/Strings.php:557
+msgid "Greeting"
+msgstr ""
+
+#: includes/Frontend/Strings.php:557
+msgid "Shown above the first message when someone is online. Leave empty for the default."
+msgstr ""
+
+#: includes/Frontend/Strings.php:558
+msgid "Message when nobody is online"
+msgstr ""
+
+#: includes/Frontend/Strings.php:558
+msgid "Leave empty for the default."
+msgstr ""
+
+#: includes/Frontend/Strings.php:559
+msgid "Hide the widget on phones"
+msgstr ""
+
+#: includes/Frontend/Strings.php:560
+msgid "New chats"
+msgstr ""
+
+#: includes/Frontend/Strings.php:560
+msgid "Teams can choose their own way."
+msgstr ""
+
+#: includes/Frontend/Strings.php:561
+msgid "Replying to a waiting chat takes it"
+msgstr ""
+
+#: includes/Frontend/Strings.php:561
+msgid "Stops two agents answering the same visitor."
+msgstr ""
+
+#: includes/Frontend/Strings.php:562
+msgid "One open chat per visitor"
+msgstr ""
+
+#: includes/Frontend/Strings.php:562
+msgid "New messages continue the open chat instead of starting another."
+msgstr ""
+
+#: includes/Frontend/Strings.php:563
+msgid "Ask for a name before chatting"
+msgstr ""
+
+#: includes/Frontend/Strings.php:564
+msgid "Ask for an email before chatting"
+msgstr ""
+
+#: includes/Frontend/Strings.php:564
+msgid "Always asked when nobody is online, so you can reply."
+msgstr ""
+
+#: includes/Frontend/Strings.php:565
+msgid "Signed-in users keep their chats on any device"
+msgstr ""
+
+#: includes/Frontend/Strings.php:566
+msgid "Email messages left while nobody is online to"
+msgstr ""
+
+#: includes/Frontend/Strings.php:566
+msgid "Separate addresses with commas. Empty means the site admin email."
+msgstr ""
+
+#: includes/Frontend/Strings.php:567
+msgid "Longest chat message"
+msgstr ""
+
+#: includes/Frontend/Strings.php:567
+#: includes/Frontend/Strings.php:583
+msgid "characters"
+msgstr ""
+
+#: includes/Frontend/Strings.php:568
+msgid "Close resolved chats after"
+msgstr ""
+
+#: includes/Frontend/Strings.php:568
+msgid "0 keeps them resolved."
+msgstr ""
+
+#: includes/Frontend/Strings.php:568
+#: includes/Frontend/Strings.php:570
+#: includes/Frontend/Strings.php:574
+#: includes/Frontend/Strings.php:581
+#: includes/Frontend/Strings.php:597
+#: includes/Frontend/Strings.php:598
+#: includes/Frontend/Strings.php:599
+msgid "days"
+msgstr ""
+
+#: includes/Frontend/Strings.php:569
+msgid "Treat an agent as offline after no signal for"
+msgstr ""
+
+#: includes/Frontend/Strings.php:569
+msgid "Covers closed tabs and lost connections."
+msgstr ""
+
+#: includes/Frontend/Strings.php:570
+msgid "Remember visitors for"
+msgstr ""
+
+#: includes/Frontend/Strings.php:570
+msgid "How long a visitor can come back to their chat."
+msgstr ""
+
+#: includes/Frontend/Strings.php:571
+msgid "Accept support requests"
+msgstr ""
+
+#: includes/Frontend/Strings.php:572
+msgid "New requests"
+msgstr ""
+
+#: includes/Frontend/Strings.php:573
+msgid "After an agent replies"
+msgstr ""
+
+#: includes/Frontend/Strings.php:574
+msgid "Customers can reopen resolved requests for"
+msgstr ""
+
+#: includes/Frontend/Strings.php:574
+msgid "0 means a resolved request cannot be reopened by replying."
+msgstr ""
+
+#: includes/Frontend/Strings.php:575
+msgid "Default priority"
+msgstr ""
+
+#: includes/Frontend/Strings.php:576
+msgid "Email new requests nobody owns to"
+msgstr ""
+
+#: includes/Frontend/Strings.php:576
+msgid "Separate addresses with commas. Empty means the site admin email. Team members are emailed for their team’s requests."
+msgstr ""
+
+#: includes/Frontend/Strings.php:577
+msgid "Email customers when a request is resolved or closed"
+msgstr ""
+
+#: includes/Frontend/Strings.php:578
+msgid "Request number prefix"
+msgstr ""
+
+#: includes/Frontend/Strings.php:578
+msgid "Up to 6 letters or numbers, like ST in ST-7KQ2M9. Existing numbers do not change."
+msgstr ""
+
+#: includes/Frontend/Strings.php:579
+msgid "Customer portal page"
+msgstr ""
+
+#: includes/Frontend/Strings.php:579
+msgid "Emails link here. Found automatically from [softtara_support_portal] if not set."
+msgstr ""
+
+#: includes/Frontend/Strings.php:580
+msgid "Request form page"
+msgstr ""
+
+#: includes/Frontend/Strings.php:580
+msgid "Linked from the chat widget. Found automatically if not set."
+msgstr ""
+
+#: includes/Frontend/Strings.php:581
+msgid "Links in request emails work for"
+msgstr ""
+
+#: includes/Frontend/Strings.php:582
+msgid "Sign-in links work for"
+msgstr ""
+
+#: includes/Frontend/Strings.php:582
+msgid "Sign-in links also work only once."
+msgstr ""
+
+#: includes/Frontend/Strings.php:582
+#: includes/Frontend/Strings.php:586
+msgid "minutes"
+msgstr ""
+
+#: includes/Frontend/Strings.php:583
+msgid "Longest request or reply"
+msgstr ""
+
+#: includes/Frontend/Strings.php:584
+msgid "Track response and resolution targets"
+msgstr ""
+
+#: includes/Frontend/Strings.php:585
+msgid "Targets by priority"
+msgstr ""
+
+#: includes/Frontend/Strings.php:585
+msgid "Topics can override these."
+msgstr ""
+
+#: includes/Frontend/Strings.php:586
+msgid "Warn before a target is due"
+msgstr ""
+
+#: includes/Frontend/Strings.php:587
+msgid "Count targets only during business hours"
+msgstr ""
+
+#: includes/Frontend/Strings.php:587
+msgid "Otherwise targets run around the clock."
+msgstr ""
+
+#. translators: %s: the site's time zone, such as Asia/Dhaka.
+#: includes/Frontend/Strings.php:589
+msgid "Business hours"
+msgstr ""
+
+#. translators: %s: the site's time zone, such as Asia/Dhaka.
+#: includes/Frontend/Strings.php:589
+#, php-format
+msgid "In your site’s time zone: %s."
+msgstr ""
+
+#: includes/Frontend/Strings.php:590
+msgid "Holidays"
+msgstr ""
+
+#: includes/Frontend/Strings.php:590
+msgid "Days that do not count towards targets."
+msgstr ""
+
+#: includes/Frontend/Strings.php:591
+msgid "Allow files in chats and requests"
+msgstr ""
+
+#: includes/Frontend/Strings.php:592
+msgid "Largest file"
+msgstr ""
+
+#: includes/Frontend/Strings.php:593
+msgid "Allowed file types"
+msgstr ""
+
+#: includes/Frontend/Strings.php:593
+msgid "Comma-separated extensions. Scripts, web pages, SVG, archives such as ZIP and macro-enabled Office files are never allowed, whatever you enter. Files are checked by their contents, not just their name."
+msgstr ""
+
+#: includes/Frontend/Strings.php:594
+msgid "Before chatting or sending a request"
+msgstr ""
+
+#: includes/Frontend/Strings.php:595
+msgid "Privacy text"
+msgstr ""
+
+#: includes/Frontend/Strings.php:595
+msgid "Leave empty for a short default. Your privacy policy page is linked automatically when set in Settings → Privacy."
+msgstr ""
+
+#: includes/Frontend/Strings.php:596
+msgid "Store visitors’ IP addresses"
+msgstr ""
+
+#: includes/Frontend/Strings.php:596
+msgid "Off by default. Rate limiting works without storing them."
+msgstr ""
+
+#: includes/Frontend/Strings.php:597
+msgid "Delete ended chats after"
+msgstr ""
+
+#: includes/Frontend/Strings.php:597
+msgid "0 keeps them. Deleted with their messages and files, permanently."
+msgstr ""
+
+#: includes/Frontend/Strings.php:598
+msgid "Delete closed requests after"
+msgstr ""
+
+#: includes/Frontend/Strings.php:598
+msgid "0 keeps them."
+msgstr ""
+
+#: includes/Frontend/Strings.php:599
+msgid "Delete spam after"
+msgstr ""
+
+#: includes/Frontend/Strings.php:599
+msgid "0 keeps it."
+msgstr ""
+
+#: includes/Frontend/Strings.php:603
+msgid "On every page"
+msgstr ""
+
+#: includes/Frontend/Strings.php:604
+msgid "On selected kinds of content"
+msgstr ""
+
+#: includes/Frontend/Strings.php:605
+msgid "Only where I add it"
+msgstr ""
+
+#: includes/Frontend/Strings.php:608
+msgid "Bottom right"
+msgstr ""
+
+#: includes/Frontend/Strings.php:609
+msgid "Bottom left"
+msgstr ""
+
+#: includes/Frontend/Strings.php:612
+msgid "Give to the least busy agent online"
+msgstr ""
+
+#: includes/Frontend/Strings.php:613
+msgid "Take turns between agents online"
+msgstr ""
+
+#: includes/Frontend/Strings.php:614
+msgid "Wait for an agent to take them"
+msgstr ""
+
+#: includes/Frontend/Strings.php:617
+msgid "Give to the agent with the fewest open requests"
+msgstr ""
+
+#: includes/Frontend/Strings.php:618
+msgid "Take turns between agents"
+msgstr ""
+
+#: includes/Frontend/Strings.php:619
+msgid "Leave unassigned until someone takes them"
+msgstr ""
+
+#: includes/Frontend/Strings.php:622
+msgid "Set \"waiting on customer\" (pauses the resolution target)"
+msgstr ""
+
+#: includes/Frontend/Strings.php:623
+msgid "Leave the status as it is"
+msgstr ""
+
+#: includes/Frontend/Strings.php:632
+msgid "Show nothing extra"
+msgstr ""
+
+#: includes/Frontend/Strings.php:633
+msgid "Show a privacy notice"
+msgstr ""
+
+#: includes/Frontend/Strings.php:634
+msgid "Require ticking an \"I agree\" box (recorded with the date)"
+msgstr ""
+
+#: includes/Frontend/Strings.php:637
+msgid "Automatic"
+msgstr ""
+
+#: includes/Frontend/Strings.php:639
+msgid "First reply within"
+msgstr ""
+
+#: includes/Frontend/Strings.php:640
+msgid "Resolved within"
+msgstr ""
+
+#: includes/Frontend/Strings.php:641
+msgid "hours"
+msgstr ""
+
+#: includes/Frontend/Strings.php:643
+msgid "Monday"
+msgstr ""
+
+#: includes/Frontend/Strings.php:644
+msgid "Tuesday"
+msgstr ""
+
+#: includes/Frontend/Strings.php:645
+msgid "Wednesday"
+msgstr ""
+
+#: includes/Frontend/Strings.php:646
+msgid "Thursday"
+msgstr ""
+
+#: includes/Frontend/Strings.php:647
+msgid "Friday"
+msgstr ""
+
+#: includes/Frontend/Strings.php:648
+msgid "Saturday"
+msgstr ""
+
+#: includes/Frontend/Strings.php:649
+msgid "Sunday"
+msgstr ""
+
+#: includes/Frontend/Strings.php:652
+msgid "Opens"
+msgstr ""
+
+#: includes/Frontend/Strings.php:653
+msgid "Closes"
+msgstr ""
+
+#: includes/Frontend/Strings.php:654
+msgid "Extra time ranges for this day are kept but only the first is shown here."
+msgstr ""
+
+#: includes/Frontend/Strings.php:655
+msgid "Add holiday"
+msgstr ""
+
+#: includes/Frontend/Strings.php:658
+msgid "No holidays."
+msgstr ""
+
+#: includes/Frontend/Strings.php:660
+msgid "Saved."
+msgstr ""
+
+#. translators: %s: list of setting names.
+#: includes/Frontend/Strings.php:662
+#, php-format
+msgid "Saved. Some values were outside their limits and were corrected: %s."
+msgstr ""
+
+#: includes/Frontend/Strings.php:663
+msgid "You have unsaved changes."
+msgstr ""
+
+#: includes/Frontend/Strings.php:664
+msgid "Preview"
+msgstr ""
+
+#: includes/Frontend/Strings.php:665
+msgid "Preview of the chat widget on your site"
+msgstr ""
+
+#: includes/Frontend/Strings.php:666
+msgid "This is the real widget on your home page, with your unsaved changes. Nothing typed here is sent."
+msgstr ""
+
+#. translators: %s: contrast ratio, such as 2.1.
+#: includes/Frontend/Strings.php:668
+#, php-format
+msgid "This colour is hard to see against a white page (contrast %s:1; at least 3:1 is recommended). The button may not stand out."
+msgstr ""
+
+#. translators: %s: contrast ratio, such as 9.4.
+#: includes/Frontend/Strings.php:670
+#, php-format
+msgid "Contrast against a white page: %s:1. Text on the button is switched to dark or light automatically for readability."
+msgstr ""
+
+#: includes/Frontend/Strings.php:671
+msgid "Filter pages"
+msgstr ""
+
+#: includes/Frontend/Strings.php:672
+msgid "See it on your site"
+msgstr ""
+
+#: includes/Frontend/Strings.php:674
+msgid "To customer: request received"
+msgstr ""
+
+#: includes/Frontend/Strings.php:675
+msgid "To customer: agent replied"
+msgstr ""
+
+#: includes/Frontend/Strings.php:676
+msgid "To customer: resolved or closed"
+msgstr ""
+
+#: includes/Frontend/Strings.php:677
+msgid "To customer: sign-in link"
+msgstr ""
+
+#: includes/Frontend/Strings.php:678
+msgid "To visitor: copy of a chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:679
+msgid "To team: new request"
+msgstr ""
+
+#: includes/Frontend/Strings.php:680
+msgid "To agent: request assigned"
+msgstr ""
+
+#: includes/Frontend/Strings.php:681
+msgid "To agent: customer replied"
+msgstr ""
+
+#: includes/Frontend/Strings.php:682
+msgid "To agent: target warning or missed"
+msgstr ""
+
+#: includes/Frontend/Strings.php:686
+msgid "Insert a placeholder:"
+msgstr ""
+
+#: includes/Frontend/Strings.php:687
+msgid "Emails are sent as plain text."
+msgstr ""
+
+#: includes/Frontend/Strings.php:688
+msgid "Save email"
+msgstr ""
+
+#: includes/Frontend/Strings.php:689
+msgid "Restore default"
+msgstr ""
+
+#: includes/Frontend/Strings.php:690
+msgid "Restore the default wording for this email?"
+msgstr ""
+
+#: includes/Frontend/Strings.php:691
+msgid "Send me a test"
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/Frontend/Strings.php:693
+#, php-format
+msgid "Test sent to %s."
+msgstr ""
+
+#: includes/Frontend/Strings.php:694
+msgid "Customised"
+msgstr ""
+
+#. translators: %s: list of placeholders such as {nope}.
+#: includes/Frontend/Strings.php:696
+#, php-format
+msgid "Saved, but these placeholders are not available in this email and will appear as typed: %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:697
+msgid "Fields"
+msgstr ""
+
+#: includes/Frontend/Strings.php:698
+msgid "Name, email, subject and description are always asked. Topic and priority can be hidden."
+msgstr ""
+
+#: includes/Frontend/Strings.php:699
+msgid "Label"
+msgstr ""
+
+#: includes/Frontend/Strings.php:700
+msgid "Key"
+msgstr ""
+
+#: includes/Frontend/Strings.php:701
+msgid "Type"
+msgstr ""
+
+#: includes/Frontend/Strings.php:702
+msgid "Help text"
+msgstr ""
+
+#: includes/Frontend/Strings.php:703
+msgid "Options, one per line"
+msgstr ""
+
+#: includes/Frontend/Strings.php:704
+msgid "Required"
+msgstr ""
+
+#: includes/Frontend/Strings.php:705
+msgid "Show on the form"
+msgstr ""
+
+#. translators: %s: field name.
+#: includes/Frontend/Strings.php:707
+#, php-format
+msgid "Move %s up"
+msgstr ""
+
+#. translators: %s: field name.
+#: includes/Frontend/Strings.php:709
+#, php-format
+msgid "Move %s down"
+msgstr ""
+
+#: includes/Frontend/Strings.php:712
+msgid "Add a field"
+msgstr ""
+
+#: includes/Frontend/Strings.php:713
+msgid "Built in"
+msgstr ""
+
+#: includes/Frontend/Strings.php:715
+msgid "Short text"
+msgstr ""
+
+#: includes/Frontend/Strings.php:717
+msgid "Long text"
+msgstr ""
+
+#: includes/Frontend/Strings.php:718
+msgid "Drop-down"
+msgstr ""
+
+#: includes/Frontend/Strings.php:719
+msgid "Choose one"
+msgstr ""
+
+#: includes/Frontend/Strings.php:720
+msgid "Tick boxes"
+msgstr ""
+
+#: includes/Frontend/Strings.php:724
+msgid "Save form"
+msgstr ""
+
+#: includes/Frontend/Strings.php:725
+msgid "New field"
+msgstr ""
+
+#: includes/Frontend/Strings.php:726
+msgid "Topics"
+msgstr ""
+
+#: includes/Frontend/Strings.php:727
+msgid "Customers pick a topic on the form. A topic can send requests to a team and set a priority."
+msgstr ""
+
+#: includes/Frontend/Strings.php:728
+msgid "New topic"
+msgstr ""
+
+#: includes/Frontend/Strings.php:729
+msgid "Add topic"
+msgstr ""
+
+#: includes/Frontend/Strings.php:730
+msgid "Send to team"
+msgstr ""
+
+#: includes/Frontend/Strings.php:732
+msgid "Default"
+msgstr ""
+
+#. translators: %s: topic name.
+#: includes/Frontend/Strings.php:737
+#, php-format
+msgid "Delete the topic %s? Its requests keep their history but lose the topic."
+msgstr ""
+
+#: includes/Frontend/Strings.php:738
+msgid "To export or erase one person’s data, use WordPress’s Tools → Export Personal Data and Erase Personal Data. Chats and requests are included."
+msgstr ""
+
+#: includes/Frontend/Strings.php:739
+msgid "Open the export tool"
+msgstr ""
+
+#: includes/Frontend/Strings.php:740
+msgid "Deletion runs once a day and cannot be undone."
+msgstr ""
+
+#: includes/Frontend/Strings.php:741
+msgid "What happens to all data if the plugin is deleted is set on System status."
+msgstr ""
+
+#: includes/Frontend/Strings.php:749
+#: includes/Frontend/Strings.php:804
+msgid "Period"
+msgstr ""
+
+#: includes/Frontend/Strings.php:751
+msgid "Last 7 days"
+msgstr ""
+
+#: includes/Frontend/Strings.php:752
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/Frontend/Strings.php:753
+msgid "Last 90 days"
+msgstr ""
+
+#: includes/Frontend/Strings.php:754
+msgid "This month"
+msgstr ""
+
+#: includes/Frontend/Strings.php:755
+msgid "Last month"
+msgstr ""
+
+#: includes/Frontend/Strings.php:756
+msgid "Custom dates"
+msgstr ""
+
+#: includes/Frontend/Strings.php:758
+msgid "From"
+msgstr ""
+
+#: includes/Frontend/Strings.php:759
+msgid "To"
+msgstr ""
+
+#: includes/Frontend/Strings.php:760
+msgid "Show"
+msgstr ""
+
+#. translators: %s: the site's time zone, such as Asia/Dhaka.
+#: includes/Frontend/Strings.php:763
+#, php-format
+msgid "Days and hours are in your site’s time zone (%s). Times are medians: half of cases were faster."
+msgstr ""
+
+#: includes/Frontend/Strings.php:764
+msgid "Working out the figures…"
+msgstr ""
+
+#: includes/Frontend/Strings.php:765
+msgid "This period has more than 50,000 chats or requests; only the first 50,000 are counted. Choose a shorter period for exact figures."
+msgstr ""
+
+#: includes/Frontend/Strings.php:769
+#: includes/Rest/ReportsController.php:131
+msgid "Chats started"
+msgstr ""
+
+#: includes/Frontend/Strings.php:770
+#: includes/Frontend/Strings.php:809
+#: includes/Frontend/Strings.php:845
+msgid "Answered"
+msgstr ""
+
+#. translators: %s: a duration, such as 3 min.
+#: includes/Frontend/Strings.php:773
+#, php-format
+msgid "9 in 10 answered within %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:774
+#: includes/Frontend/Strings.php:810
+msgid "Satisfied"
+msgstr ""
+
+#. translators: 1: number of ratings. 2: average rating, such as 4.5.
+#: includes/Frontend/Strings.php:776
+#, php-format
+msgid "Ratings: %1$d, average %2$s out of 5"
+msgstr ""
+
+#: includes/Frontend/Strings.php:777
+msgid "No ratings yet"
+msgstr ""
+
+#. translators: %d: number of messages left while nobody was online.
+#: includes/Frontend/Strings.php:779
+#, php-format
+msgid "Left a message while nobody was online: %d"
+msgstr ""
+
+#: includes/Frontend/Strings.php:780
+#: includes/Rest/ReportsController.php:140
+msgid "Requests opened"
+msgstr ""
+
+#. translators: 1: requests resolved in the period. 2: requests open now.
+#: includes/Frontend/Strings.php:782
+#, php-format
+msgid "Resolved in this period: %1$d. Open now: %2$d."
+msgstr ""
+
+#: includes/Frontend/Strings.php:783
+#: includes/Frontend/Strings.php:808
+msgid "Time to resolve"
+msgstr ""
+
+#: includes/Frontend/Strings.php:784
+msgid "First-reply target met"
+msgstr ""
+
+#: includes/Frontend/Strings.php:785
+msgid "Resolution target met"
+msgstr ""
+
+#. translators: 1: targets met. 2: targets decided.
+#: includes/Frontend/Strings.php:787
+#, php-format
+msgid "%1$d of %2$d"
+msgstr ""
+
+#: includes/Frontend/Strings.php:788
+msgid "No targets decided yet"
+msgstr ""
+
+#. translators: %d: number of requests reopened.
+#: includes/Frontend/Strings.php:790
+#, php-format
+msgid "Reopened: %d"
+msgstr ""
+
+#: includes/Frontend/Strings.php:791
+msgid "None"
+msgstr ""
+
+#. translators: %s: a duration, such as 3 min.
+#: includes/Frontend/Strings.php:793
+#, php-format
+msgid "Average: %s"
+msgstr ""
+
+#. translators: %s: a percentage, such as 4%.
+#: includes/Frontend/Strings.php:795
+#, php-format
+msgid "Reopened: %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:796
+msgid "Where they stand now"
+msgstr ""
+
+#: includes/Frontend/Strings.php:797
+msgid "Pages they started from"
+msgstr ""
+
+#: includes/Frontend/Strings.php:798
+msgid "Open right now"
+msgstr ""
+
+#: includes/Frontend/Strings.php:799
+msgid "Opened in this period"
+msgstr ""
+
+#: includes/Frontend/Strings.php:800
+msgid "By status"
+msgstr ""
+
+#: includes/Frontend/Strings.php:801
+msgid "By team"
+msgstr ""
+
+#: includes/Frontend/Strings.php:802
+msgid "How these figures are worked out"
+msgstr ""
+
+#: includes/Frontend/Strings.php:804
+msgid "Whole days in your site’s time zone. Chats and requests count in the period they started; \"resolved in this period\" counts by the day they were resolved."
+msgstr ""
+
+#: includes/Frontend/Strings.php:805
+msgid "Median"
+msgstr ""
+
+#: includes/Frontend/Strings.php:805
+msgid "Half of cases were faster than this. Unlike an average, one very slow case cannot distort it."
+msgstr ""
+
+#: includes/Frontend/Strings.php:806
+msgid "9 in 10"
+msgstr ""
+
+#: includes/Frontend/Strings.php:806
+msgid "The 90th percentile: nine in ten cases were at least this fast."
+msgstr ""
+
+#: includes/Frontend/Strings.php:807
+msgid "From the start to the first public reply by a person. Automatic emails and private notes do not count."
+msgstr ""
+
+#: includes/Frontend/Strings.php:808
+msgid "From the start until it was marked resolved, in calendar time."
+msgstr ""
+
+#: includes/Frontend/Strings.php:809
+msgid "Chats that received a public reply from an agent."
+msgstr ""
+
+#: includes/Frontend/Strings.php:810
+msgid "Ratings of 4 or 5 out of 5, as a share of all ratings given."
+msgstr ""
+
+#: includes/Frontend/Strings.php:811
+#: includes/Frontend/Strings.php:872
+msgid "Targets met"
+msgstr ""
+
+#: includes/Frontend/Strings.php:811
+msgid "Requests whose first reply or resolution came by the target time, counting business hours if they are switched on and not counting time waiting on the customer. Requests whose target has not yet passed are left out."
+msgstr ""
+
+#: includes/Frontend/Strings.php:812
+msgid "Share of requests opened in the period that were reopened at least once."
+msgstr ""
+
+#: includes/Frontend/Strings.php:813
+msgid "Missing data"
+msgstr ""
+
+#: includes/Frontend/Strings.php:813
+msgid "A dash means there was nothing to measure. It is never shown as zero."
+msgstr ""
+
+#. translators: 1: the change, such as "up 12%" or "2 min faster". 2: the earlier dates, such as 22 Oct – 20 Nov.
+#: includes/Frontend/Strings.php:817
+#, php-format
+msgid "%1$s compared with %2$s"
+msgstr ""
+
+#. translators: %s: a percentage or number of points, such as 12%.
+#: includes/Frontend/Strings.php:819
+#, php-format
+msgid "up %s"
+msgstr ""
+
+#. translators: %s: a percentage or number of points, such as 12%.
+#: includes/Frontend/Strings.php:821
+#, php-format
+msgid "down %s"
+msgstr ""
+
+#. translators: %s: a duration, such as 2 min.
+#: includes/Frontend/Strings.php:823
+#, php-format
+msgid "%s faster"
+msgstr ""
+
+#. translators: %s: a duration, such as 2 min.
+#: includes/Frontend/Strings.php:825
+#, php-format
+msgid "%s slower"
+msgstr ""
+
+#. translators: %s: a number, such as 4.5.
+#: includes/Frontend/Strings.php:827
+#, php-format
+msgid "%s points"
+msgstr ""
+
+#: includes/Frontend/Strings.php:828
+msgid "no change"
+msgstr ""
+
+#. translators: %s: the earlier dates, such as 22 Oct – 20 Nov.
+#: includes/Frontend/Strings.php:830
+#, php-format
+msgid "Nothing to compare with in %s"
+msgstr ""
+
+#. translators: %s: a number.
+#: includes/Frontend/Strings.php:832
+#, php-format
+msgid "Most in a day: %s"
+msgstr ""
+
+#. translators: %d: seconds.
+#: includes/Frontend/Strings.php:835
+#, php-format
+msgid "%d s"
+msgstr ""
+
+#. translators: %d: minutes.
+#: includes/Frontend/Strings.php:837
+#, php-format
+msgid "%d min"
+msgstr ""
+
+#. translators: 1: hours. 2: minutes.
+#: includes/Frontend/Strings.php:839
+#, php-format
+msgid "%1$d h %2$d min"
+msgstr ""
+
+#. translators: 1: days. 2: hours.
+#: includes/Frontend/Strings.php:841
+#, php-format
+msgid "%1$d d %2$d h"
+msgstr ""
+
+#: includes/Frontend/Strings.php:843
+msgid "Chats per day"
+msgstr ""
+
+#: includes/Frontend/Strings.php:844
+#: includes/Privacy/PersonalData.php:159
+#: includes/Rest/ReportsController.php:171
+msgid "Started"
+msgstr ""
+
+#: includes/Frontend/Strings.php:846
+msgid "Busiest times"
+msgstr ""
+
+#: includes/Frontend/Strings.php:847
+msgid "When chats start, by day and hour. Darker means more."
+msgstr ""
+
+#: includes/Frontend/Strings.php:848
+#: includes/Rest/ReportsController.php:156
+msgid "Ratings"
+msgstr ""
+
+#: includes/Frontend/Strings.php:851
+msgid "Requests per day"
+msgstr ""
+
+#: includes/Frontend/Strings.php:852
+#: includes/Privacy/PersonalData.php:212
+#: includes/Rest/ReportsController.php:213
+msgid "Opened"
+msgstr ""
+
+#: includes/Frontend/Strings.php:854
+msgid "By topic"
+msgstr ""
+
+#: includes/Frontend/Strings.php:855
+msgid "By priority"
+msgstr ""
+
+#: includes/Frontend/Strings.php:856
+msgid "How they came in"
+msgstr ""
+
+#: includes/Frontend/Strings.php:858
+msgid "Show as table"
+msgstr ""
+
+#: includes/Frontend/Strings.php:859
+msgid "Show as chart"
+msgstr ""
+
+#: includes/Frontend/Strings.php:860
+msgid "Day"
+msgstr ""
+
+#: includes/Frontend/Strings.php:861
+msgid "Count"
+msgstr ""
+
+#: includes/Frontend/Strings.php:862
+msgid "Mon"
+msgstr ""
+
+#: includes/Frontend/Strings.php:862
+msgid "Tue"
+msgstr ""
+
+#: includes/Frontend/Strings.php:862
+msgid "Wed"
+msgstr ""
+
+#: includes/Frontend/Strings.php:862
+msgid "Thu"
+msgstr ""
+
+#: includes/Frontend/Strings.php:862
+msgid "Fri"
+msgstr ""
+
+#: includes/Frontend/Strings.php:862
+msgid "Sat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:862
+msgid "Sun"
+msgstr ""
+
+#. translators: 1: weekday. 2: hour of the day. 3: number of chats.
+#: includes/Frontend/Strings.php:864
+#, php-format
+msgid "%1$s %2$s:00, chats: %3$d"
+msgstr ""
+
+#: includes/Frontend/Strings.php:867
+msgid "Replies"
+msgstr ""
+
+#: includes/Frontend/Strings.php:873
+msgid "No agent activity in this period."
+msgstr ""
+
+#: includes/Frontend/Strings.php:874
+msgid "Use these figures to plan cover and spot who needs help, not to rank people: a few hard cases can make anyone look slow."
+msgstr ""
+
+#: includes/Frontend/Strings.php:875
+msgid "Download CSV"
+msgstr ""
+
+#: includes/Frontend/Strings.php:877
+msgid "Summary"
+msgstr ""
+
+#: includes/Frontend/Strings.php:882
+msgid "Names and emails are included only for people allowed to see contacts."
+msgstr ""
+
+#: includes/Frontend/Strings.php:883
+msgid "Nothing happened in this period."
+msgstr ""
+
+#: includes/Frontend/Strings.php:911
+msgid "Send request"
+msgstr ""
+
+#: includes/Frontend/Strings.php:916
+msgid "optional"
+msgstr ""
+
+#: includes/Frontend/Strings.php:917
+msgid "Choose…"
+msgstr ""
+
+#: includes/Frontend/Strings.php:918
+msgid "Some fields need attention. They are marked below."
+msgstr ""
+
+#. translators: 1: most files at a time. 2: size limit in megabytes.
+#: includes/Frontend/Strings.php:921
+#, php-format
+msgid "Up to %1$d at a time, %2$d MB each."
+msgstr ""
+
+#: includes/Frontend/Strings.php:930
+msgid "Request received"
+msgstr ""
+
+#. translators: %s: the customer's email address.
+#: includes/Frontend/Strings.php:932
+#, php-format
+msgid "Keep this number. We emailed a confirmation to %s with a link to follow your request."
+msgstr ""
+
+#: includes/Frontend/Strings.php:933
+msgid "View your request"
+msgstr ""
+
+#: includes/Frontend/Strings.php:934
+msgid "Send another request"
+msgstr ""
+
+#. translators: %d: number of files that could not be saved.
+#: includes/Frontend/Strings.php:936
+#, php-format
+msgid "Files that could not be saved: %d. You can add them as a reply."
+msgstr ""
+
+#: includes/Frontend/Strings.php:939
+msgid "Loading…"
+msgstr ""
+
+#: includes/Frontend/Strings.php:940
+msgid "Your support requests"
+msgstr ""
+
+#: includes/Frontend/Strings.php:941
+msgid "Enter the email you used. We will send a link that signs you in."
+msgstr ""
+
+#: includes/Frontend/Strings.php:943
+msgid "Email me a sign-in link"
+msgstr ""
+
+#: includes/Frontend/Strings.php:944
+msgid "Check your inbox for a link from us. It works once and expires soon."
+msgstr ""
+
+#: includes/Frontend/Strings.php:947
+msgid "You have no support requests yet."
+msgstr ""
+
+#: includes/Frontend/Strings.php:948
+msgid "Sign out"
+msgstr ""
+
+#. translators: %s: the customer's name or email.
+#: includes/Frontend/Strings.php:950
+#, php-format
+msgid "Signed in as %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:951
+msgid "Viewing one request from an emailed link."
+msgstr ""
+
+#: includes/Frontend/Strings.php:952
+msgid "All requests"
+msgstr ""
+
+#. translators: %s: a date.
+#: includes/Frontend/Strings.php:954
+#, php-format
+msgid "Opened %s"
+msgstr ""
+
+#. translators: %s: a date.
+#: includes/Frontend/Strings.php:956
+#, php-format
+msgid "Updated %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:957
+msgid "Your reply"
+msgstr ""
+
+#: includes/Frontend/Strings.php:959
+msgid "This request is resolved. Replying will reopen it."
+msgstr ""
+
+#. translators: %s: support request number.
+#: includes/Frontend/Strings.php:961
+#, php-format
+msgid "This request is closed. Send a new request and mention %s."
+msgstr ""
+
+#: includes/Frontend/Strings.php:963
+#: includes/Privacy/PersonalData.php:251
+#: includes/Services/Messages.php:350
+msgid "Support"
+msgstr ""
+
+#: includes/Frontend/Strings.php:966
+msgid "Request reopened"
+msgstr ""
+
+#: includes/Frontend/Strings.php:967
+msgid "Details you gave"
+msgstr ""
+
+#: includes/Frontend/Strings.php:968
+msgid "That link has expired or was already used. Request a new one below."
+msgstr ""
+
+#: includes/Frontend/Strings.php:969
+msgid "That link is not valid. Request a new one below."
+msgstr ""
+
+#: includes/Frontend/Strings.php:970
+msgid "This request is not available. You may need to sign in again."
+msgstr ""
+
+#: includes/Frontend/Strings.php:975
+#: includes/Rest/TicketPublicController.php:186
+msgid "Please sign in to send a support request."
+msgstr ""
+
+#: includes/Frontend/Strings.php:976
+msgid "Sign in"
+msgstr ""
+
+#. translators: 1: site name, 2: visitor name
+#: includes/Notifications/ChatNotifier.php:61
+#, php-format
+msgid "[%1$s] New offline message from %2$s"
+msgstr ""
+
+#: includes/Notifications/ChatNotifier.php:63
+msgid "a visitor"
+msgstr ""
+
+#: includes/Notifications/ChatNotifier.php:66
+msgid "Nobody was online when this message arrived. It is waiting in the chat queue."
+msgstr ""
+
+#. translators: 1: site name, 2: chat number
+#: includes/Notifications/ChatNotifier.php:87
+#, php-format
+msgid "[%1$s] Chat #%2$d was assigned to you"
+msgstr ""
+
+#. translators: %d: chat number
+#: includes/Notifications/ChatNotifier.php:93
+#, php-format
+msgid "Chat #%d is now yours. Open it to reply:"
+msgstr ""
+
+#. translators: 1: site name, 2: chat number
+#: includes/Notifications/ChatNotifier.php:117
+#, php-format
+msgid "[%1$s] New reply in chat #%2$d"
+msgstr ""
+
+#. translators: %d: chat number
+#: includes/Notifications/ChatNotifier.php:123
+#, php-format
+msgid "The visitor replied in chat #%d while you were away. Open it to read and reply:"
+msgstr ""
+
+#. translators: %s: visitor name
+#: includes/Notifications/ChatNotifier.php:132
+#, php-format
+msgid "Name: %s"
+msgstr ""
+
+#. translators: %s: visitor email
+#: includes/Notifications/ChatNotifier.php:134
+#, php-format
+msgid "Email: %s"
+msgstr ""
+
+#. translators: %s: page address
+#: includes/Notifications/ChatNotifier.php:138
+#, php-format
+msgid "Page: %s"
+msgstr ""
+
+#. translators: %d: chat number
+#: includes/Notifications/ChatNotifier.php:141
+#, php-format
+msgid "Chat: #%d"
+msgstr ""
+
+#: includes/Notifications/ChatNotifier.php:142
+msgid "Message:"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:24
+#: includes/Notifications/EmailTemplates.php:29
+msgid "[{ticket_number}] {subject}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:25
+msgid ""
+"Hi {customer_name},\n"
+"\n"
+"Thanks for contacting {site_name}. We have received your request and will reply as soon as we can.\n"
+"\n"
+"Ticket: {ticket_number}\n"
+"Subject: {subject}\n"
+"Status: {status}\n"
+"\n"
+"{link_line}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:30
+msgid ""
+"Hi {customer_name},\n"
+"\n"
+"{agent_name} replied to your request:\n"
+"\n"
+"{reply}\n"
+"\n"
+"{link_line}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:34
+msgid "[{ticket_number}] Your request is now {status}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:35
+msgid ""
+"Hi {customer_name},\n"
+"\n"
+"Your request \"{subject}\" is now {status}.\n"
+"\n"
+"{link_line}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:39
+msgid "Your sign-in link for {site_name} support"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:40
+msgid ""
+"Use this link to see your support requests. It works once and expires in {minutes} minutes.\n"
+"\n"
+"{url}\n"
+"\n"
+"If you did not ask for this, you can ignore this email."
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:44
+msgid "Your chat with {site_name}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:45
+msgid ""
+"Hi {customer_name},\n"
+"\n"
+"Here is a copy of your chat with {site_name}.\n"
+"\n"
+"{transcript}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:49
+msgid "[{ticket_number}] New ticket: {subject}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:50
+msgid ""
+"{customer_name} <{customer_email}> opened a ticket.\n"
+"\n"
+"Priority: {priority}\n"
+"Category: {category}\n"
+"\n"
+"{description}\n"
+"\n"
+"Open it: {agent_link}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:54
+msgid "[{ticket_number}] Assigned to you: {subject}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:55
+msgid ""
+"Ticket {ticket_number} from {customer_name} is now yours.\n"
+"\n"
+"Priority: {priority}\n"
+"Due: {due}\n"
+"\n"
+"Open it: {agent_link}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:59
+msgid "[{ticket_number}] Customer replied: {subject}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:60
+msgid ""
+"{customer_name} replied:\n"
+"\n"
+"{reply}\n"
+"\n"
+"Open it: {agent_link}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:64
+msgid "[{ticket_number}] {sla_headline}"
+msgstr ""
+
+#: includes/Notifications/EmailTemplates.php:65
+msgid ""
+"{sla_headline}\n"
+"\n"
+"Ticket: {ticket_number}\n"
+"Subject: {subject}\n"
+"Priority: {priority}\n"
+"Due: {due}\n"
+"\n"
+"Open it: {agent_link}"
+msgstr ""
+
+#: includes/Notifications/TicketNotifier.php:88
+msgid "(files attached; open the request to see them)"
+msgstr ""
+
+#: includes/Notifications/TicketNotifier.php:141
+msgid "first response"
+msgstr ""
+
+#: includes/Notifications/TicketNotifier.php:141
+msgid "resolution"
+msgstr ""
+
+#. translators: %s: first response or resolution
+#: includes/Notifications/TicketNotifier.php:144
+#, php-format
+msgid "SLA missed: %s target has passed"
+msgstr ""
+
+#. translators: %s: first response or resolution
+#: includes/Notifications/TicketNotifier.php:146
+#, php-format
+msgid "SLA warning: %s due soon"
+msgstr ""
+
+#. translators: %s: link to the request
+#. translators: %s: example link
+#: includes/Notifications/TicketNotifier.php:189
+#: includes/Rest/SettingsController.php:233
+#, php-format
+msgid ""
+"View or reply to your request:\n"
+"%s"
+msgstr ""
+
+#: includes/Notifications/TicketNotifier.php:190
+msgid "Keep this ticket number for reference when you contact us."
+msgstr ""
+
+#: includes/Notifications/TicketNotifier.php:194
+#: includes/Rest/AgentChatController.php:271
+#: includes/Rest/VisitorController.php:416
+#: includes/Services/CannedReplies.php:153
+msgid "there"
+msgstr ""
+
+#: includes/Privacy/Consent.php:26
+msgid "We store your name, email and messages to answer you. See our privacy policy for details."
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:45
+#: includes/Privacy/PersonalData.php:54
+#: includes/Privacy/PersonalData.php:359
+msgid "Softtara Live Chat & Support"
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:142
+msgid "Consent given"
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:148
+msgid "Support contact details"
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:204
+msgid "Name given"
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:208
+msgid "Email given"
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:328
+msgid "Softtara Support: the person’s details, messages and files were removed; staff replies and the request records were kept, without personal details."
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:354
+msgid "When you use our live chat or send a support request, we store your name, your email address, the messages and files you send, and the page you were on. We use this to answer you and to keep a record of your request."
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:355
+msgid "A cookie keeps your chat connected as you move between pages, and another lets you follow your support requests after using a link we email you. These cookies contain only a random code."
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:356
+msgid "This information is stored on this website’s own server. You can ask us for a copy of it, or ask us to remove it."
+msgstr ""
+
+#: includes/Rest/AgentAdminController.php:256
+msgid "That WordPress user does not exist."
+msgstr ""
+
+#: includes/Rest/AgentAdminController.php:259
+msgid "This person is already an agent."
+msgstr ""
+
+#: includes/Rest/AgentAdminController.php:274
+#: includes/Rest/AgentAdminController.php:293
+msgid "This person is not an agent."
+msgstr ""
+
+#: includes/Rest/AgentAdminController.php:282
+msgid "The changes could not be saved."
+msgstr ""
+
+#: includes/Rest/AgentAdminController.php:297
+msgid "You cannot remove someone with more access than you."
+msgstr ""
+
+#: includes/Rest/AgentAdminController.php:378
+msgid "Confirm that you want to delete this team."
+msgstr ""
+
+#: includes/Rest/AgentAdminController.php:480
+msgid "You cannot give someone access you do not have yourself."
+msgstr ""
+
+#: includes/Rest/AgentAdminController.php:485
+msgid "You cannot change someone with more access than you."
+msgstr ""
+
+#: includes/Rest/AgentChatController.php:259
+msgid "The visitor gave no email address."
+msgstr ""
+
+#: includes/Rest/AgentChatController.php:262
+msgid "A copy was sent several times recently. Try again later."
+msgstr ""
+
+#: includes/Rest/AgentChatController.php:266
+#: includes/Rest/VisitorController.php:411
+msgid "There is nothing to send yet."
+msgstr ""
+
+#: includes/Rest/AgentChatController.php:276
+msgid "The email could not be sent. Check that this site can send mail."
+msgstr ""
+
+#: includes/Rest/AgentChatController.php:395
+msgid "Reopen the chat before replying. You can still add private notes."
+msgstr ""
+
+#: includes/Rest/AgentChatController.php:431
+msgid "Confirm that you want to delete this chat permanently."
+msgstr ""
+
+#: includes/Rest/AgentTicketController.php:384
+msgid "Confirm that you want to delete this ticket permanently."
+msgstr ""
+
+#: includes/Rest/AgentTicketController.php:425
+msgid "Choose public or private."
+msgstr ""
+
+#: includes/Rest/AgentTicketController.php:428
+msgid "Reopen the ticket before replying. You can still add private notes."
+msgstr ""
+
+#: includes/Rest/AgentTicketController.php:568
+#: includes/Rest/AgentTicketController.php:615
+#: includes/Rest/TicketPublicController.php:409
+#: includes/Services/TicketReplies.php:42
+#: includes/Services/Tickets.php:631
+msgid "Ticket not found."
+msgstr ""
+
+#: includes/Rest/AttachmentController.php:54
+msgid "File not found or link expired."
+msgstr ""
+
+#: includes/Rest/Controller.php:29
+msgid "This request must come from the support widget."
+msgstr ""
+
+#: includes/Rest/Controller.php:40
+msgid "Sign in to continue."
+msgstr ""
+
+#: includes/Rest/Controller.php:91
+#: includes/Services/ChatTicketLinks.php:30
+#: includes/Services/Conversations.php:644
+msgid "Chat not found."
+msgstr ""
+
+#: includes/Rest/DeskController.php:250
+#: includes/Services/Presence.php:37
+msgid "You are not set up as an agent."
+msgstr ""
+
+#: includes/Rest/DeskController.php:296
+msgid "Contact not found."
+msgstr ""
+
+#: includes/Rest/ReportsController.php:77
+#: includes/Services/Teams.php:77
+#: includes/Services/Teams.php:115
+#: includes/Services/Teams.php:143
+msgid "That team no longer exists."
+msgstr ""
+
+#: includes/Rest/ReportsController.php:127
+msgid "Measure"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:132
+msgid "Chats answered (%)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:133
+msgid "Messages left while offline"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:134
+#: includes/Rest/ReportsController.php:156
+msgid "Chat first reply, median (seconds)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:135
+msgid "Chat first reply, 90th percentile (seconds)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:136
+msgid "Chat first reply, average (seconds)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:137
+msgid "Chat ratings"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:138
+msgid "Average rating (1-5)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:139
+msgid "Satisfied, rated 4 or 5 (%)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:141
+#: includes/Rest/ReportsController.php:156
+msgid "Requests resolved"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:142
+msgid "Open requests now"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:143
+msgid "Request first reply, median (seconds)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:144
+msgid "Request resolution, median (seconds)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:145
+msgid "Request resolution, average (seconds)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:146
+msgid "Request first reply, average (seconds)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:147
+msgid "Requests reopened (%)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:148
+msgid "First-reply target met (%)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:149
+msgid "Resolution target met (%)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:150
+msgid "Requests reopened"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:156
+msgid "Chats owned"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:156
+msgid "Chat replies"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:156
+msgid "Average rating"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:156
+msgid "Requests owned"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:156
+msgid "Request replies"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:156
+msgid "Targets met (%)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:171
+msgid "Chat"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:171
+msgid "Left while offline"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:171
+#: includes/Rest/ReportsController.php:213
+msgid "First reply (seconds)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:173
+msgid "Visitor name"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:173
+msgid "Visitor email"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:195
+msgid "yes"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:195
+msgid "no"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:213
+msgid "First-reply target"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:213
+msgid "Resolution (seconds)"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:213
+msgid "Resolution target"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:213
+msgid "Times reopened"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:215
+msgid "Requester name"
+msgstr ""
+
+#: includes/Rest/ReportsController.php:215
+msgid "Requester email"
+msgstr ""
+
+#: includes/Rest/SettingsController.php:170
+#: includes/Rest/SettingsController.php:212
+msgid "Unknown email."
+msgstr ""
+
+#: includes/Rest/SettingsController.php:175
+msgid "An email needs a subject and some text."
+msgstr ""
+
+#: includes/Rest/SettingsController.php:178
+msgid "Keep the email under 10,000 characters."
+msgstr ""
+
+#: includes/Rest/SettingsController.php:216
+msgid "Test"
+msgstr ""
+
+#: includes/Rest/SettingsController.php:218
+msgid "WordPress could not send the email. Check that this site can send mail (an SMTP plugin usually helps)."
+msgstr ""
+
+#: includes/Rest/SettingsController.php:227
+msgid "Alex Example"
+msgstr ""
+
+#: includes/Rest/SettingsController.php:230
+msgid "My order has not arrived"
+msgstr ""
+
+#: includes/Rest/SettingsController.php:235
+msgid "Thanks for waiting. Your parcel left our warehouse this morning."
+msgstr ""
+
+#: includes/Rest/SettingsController.php:239
+msgid "Orders"
+msgstr ""
+
+#: includes/Rest/SettingsController.php:240
+msgid "I ordered last week and nothing has arrived yet."
+msgstr ""
+
+#: includes/Rest/SettingsController.php:243
+msgid "SLA warning: first response due soon"
+msgstr ""
+
+#: includes/Rest/SettingsController.php:244
+msgid ""
+"Alex (10:02): Hi, where is my order?\n"
+"\n"
+"Support (10:03): Let me check that for you."
+msgstr ""
+
+#: includes/Rest/TicketAdminController.php:136
+msgid "Confirm that you want to delete this category."
+msgstr ""
+
+#: includes/Rest/TicketAdminController.php:162
+#: includes/Services/TicketForms.php:55
+msgid "That form no longer exists."
+msgstr ""
+
+#: includes/Rest/TicketPublicController.php:152
+#: includes/Rest/TicketPublicController.php:194
+#: includes/Services/Tickets.php:102
+msgid "Support tickets are turned off."
+msgstr ""
+
+#: includes/Rest/TicketPublicController.php:156
+msgid "The support form is not set up."
+msgstr ""
+
+#: includes/Rest/TicketPublicController.php:204
+msgid "Please agree before sending your request."
+msgstr ""
+
+#: includes/Rest/TicketPublicController.php:209
+msgid "Some fields need attention."
+msgstr ""
+
+#: includes/Rest/TicketPublicController.php:218
+#: includes/Rest/TicketPublicController.php:274
+msgid "Too many requests. Wait a while and try again."
+msgstr ""
+
+#: includes/Rest/TicketPublicController.php:225
+#: includes/Rest/TicketPublicController.php:384
+msgid "Too many uploads. Wait a while and try again."
+msgstr ""
+
+#: includes/Rest/TicketPublicController.php:269
+msgid "If we have requests for that address, we have emailed a sign-in link. It expires soon, so use it promptly."
+msgstr ""
+
+#: includes/Rest/TicketPublicController.php:377
+#: includes/Rest/VisitorController.php:467
+msgid "You are sending too fast. Wait a moment and try again."
+msgstr ""
+
+#: includes/Rest/VisitorController.php:274
+msgid "Tell us your details before starting a chat."
+msgstr ""
+
+#: includes/Rest/VisitorController.php:396
+msgid "Chat copies by email are turned off on this site."
+msgstr ""
+
+#: includes/Rest/VisitorController.php:404
+msgid "Add your email address to receive a copy of the chat."
+msgstr ""
+
+#: includes/Rest/VisitorController.php:422
+msgid "The email could not be sent. Please try again later."
+msgstr ""
+
+#: includes/Services/Attachments.php:99
+msgid "File uploads are turned off."
+msgstr ""
+
+#. translators: %d: maximum files
+#: includes/Services/Attachments.php:103
+#, php-format
+msgid "Attach up to %d files at a time."
+msgstr ""
+
+#: includes/Services/Attachments.php:122
+#: includes/Services/Attachments.php:125
+msgid "The file did not upload completely. Try again."
+msgstr ""
+
+#: includes/Services/Attachments.php:129
+msgid "The file is empty."
+msgstr ""
+
+#. translators: %d: size limit in MB
+#: includes/Services/Attachments.php:133
+#, php-format
+msgid "Files can be up to %d MB."
+msgstr ""
+
+#: includes/Services/Attachments.php:137
+#: includes/Services/Attachments.php:141
+#: includes/Services/Attachments.php:150
+msgid "That type of file is not accepted."
+msgstr ""
+
+#: includes/Services/Attachments.php:145
+msgid "The file’s contents do not match its name."
+msgstr ""
+
+#: includes/Services/CannedReplies.php:109
+msgid "Only people who manage shared saved replies can change this one."
+msgstr ""
+
+#: includes/Services/CannedReplies.php:135
+msgid "Only people who manage shared saved replies can delete this one."
+msgstr ""
+
+#: includes/Services/CannedReplies.php:192
+msgid "Give the reply a name."
+msgstr ""
+
+#: includes/Services/CannedReplies.php:206
+msgid "Write the reply text."
+msgstr ""
+
+#: includes/Services/CannedReplies.php:216
+msgid "Saved replies can be up to 10,000 characters."
+msgstr ""
+
+#: includes/Services/CannedReplies.php:230
+msgid "Shortcuts use letters, numbers, dashes and underscores, like \"refund\"."
+msgstr ""
+
+#: includes/Services/CannedReplies.php:246
+msgid "Choose who can use this reply."
+msgstr ""
+
+#: includes/Services/CannedReplies.php:256
+msgid "You can save personal replies. Shared replies need permission to manage them."
+msgstr ""
+
+#: includes/Services/CannedReplies.php:269
+msgid "Choose the team that can use this reply."
+msgstr ""
+
+#: includes/Services/CannedReplies.php:292
+msgid "Saved reply not found."
+msgstr ""
+
+#: includes/Services/ChatTicketLinks.php:34
+msgid "This visitor has no email address, so a ticket cannot be created for them."
+msgstr ""
+
+#: includes/Services/ChatTicketLinks.php:38
+msgid "This chat has no messages to turn into a ticket."
+msgstr ""
+
+#. translators: %d: chat number
+#: includes/Services/ChatTicketLinks.php:45
+#, php-format
+msgid "Follow-up to chat #%d"
+msgstr ""
+
+#: includes/Services/ChatTicketLinks.php:77
+msgid "Chat or ticket not found."
+msgstr ""
+
+#: includes/Services/Conversations.php:62
+msgid "This chat no longer exists."
+msgstr ""
+
+#: includes/Services/Conversations.php:89
+msgid "Live chat is turned off."
+msgstr ""
+
+#: includes/Services/Conversations.php:145
+msgid "Your message could not be saved. Please try again."
+msgstr ""
+
+#: includes/Services/Conversations.php:210
+msgid "Only waiting or active chats can be claimed."
+msgstr ""
+
+#: includes/Services/Conversations.php:217
+msgid "Another agent has already taken this chat."
+msgstr ""
+
+#: includes/Services/Conversations.php:270
+msgid "Reopen the chat before assigning it."
+msgstr ""
+
+#: includes/Services/Conversations.php:362
+msgid "Reopen the chat before transferring it."
+msgstr ""
+
+#: includes/Services/Conversations.php:367
+#: includes/Services/Tickets.php:371
+msgid "Choose an active team."
+msgstr ""
+
+#: includes/Services/Conversations.php:433
+msgid "You own this chat. Assign it to someone else or return it to the queue first."
+msgstr ""
+
+#: includes/Services/Conversations.php:455
+#: includes/Services/Tickets.php:413
+msgid "That status change is not allowed."
+msgstr ""
+
+#: includes/Services/Conversations.php:483
+msgid "This visitor already has another open chat. Close that one first."
+msgstr ""
+
+#: includes/Services/Conversations.php:534
+#: includes/Services/Tickets.php:474
+msgid "Choose low, normal, high or urgent."
+msgstr ""
+
+#: includes/Services/Conversations.php:554
+msgid "You can rate the chat once it has been resolved."
+msgstr ""
+
+#: includes/Services/Conversations.php:557
+msgid "Choose a rating from 1 to 5."
+msgstr ""
+
+#: includes/Services/Conversations.php:572
+msgid "This chat has already been rated."
+msgstr ""
+
+#: includes/Services/Conversations.php:635
+msgid "That person cannot answer chats."
+msgstr ""
+
+#: includes/Services/Conversations.php:638
+msgid "That agent is not in the team this chat belongs to."
+msgstr ""
+
+#: includes/Services/Messages.php:37
+msgid "Write a message before sending."
+msgstr ""
+
+#. translators: %d: maximum characters
+#: includes/Services/Messages.php:42
+#, php-format
+msgid "Messages can be up to %d characters."
+msgstr ""
+
+#: includes/Services/Messages.php:62
+#: includes/Services/Messages.php:65
+msgid "Invalid message."
+msgstr ""
+
+#: includes/Services/Messages.php:68
+msgid "This chat has ended. Start a new chat to keep talking."
+msgstr ""
+
+#: includes/Services/Messages.php:104
+msgid "The message could not be saved. Please try again."
+msgstr ""
+
+#: includes/Services/Presence.php:42
+msgid "Choose online, away or offline."
+msgstr ""
+
+#: includes/Services/Reports.php:38
+msgid "Choose valid start and end dates."
+msgstr ""
+
+#: includes/Services/Reports.php:41
+msgid "The end date must be on or after the start date."
+msgstr ""
+
+#. translators: %d: maximum number of days
+#: includes/Services/Reports.php:46
+#, php-format
+msgid "Choose a period of up to %d days."
+msgstr ""
+
+#: includes/Services/Teams.php:48
+#: includes/Services/Teams.php:83
+msgid "Give the team a name."
+msgstr ""
+
+#: includes/Services/Teams.php:52
+#: includes/Services/Teams.php:92
+msgid "Choose a valid routing mode."
+msgstr ""
+
+#: includes/Services/Teams.php:98
+#: includes/Services/TicketCategories.php:82
+msgid "Choose active or archived."
+msgstr ""
+
+#: includes/Services/Teams.php:118
+msgid "Choose a different, existing team to move work to."
+msgstr ""
+
+#: includes/Services/Teams.php:146
+msgid "Only agents can join a team. Add this person as an agent first."
+msgstr ""
+
+#: includes/Services/TicketCategories.php:74
+#: includes/Services/TicketCategories.php:99
+msgid "That category no longer exists."
+msgstr ""
+
+#: includes/Services/TicketCategories.php:102
+msgid "Choose a different, existing category to move tickets to."
+msgstr ""
+
+#: includes/Services/TicketCategories.php:122
+msgid "Give the category a name."
+msgstr ""
+
+#: includes/Services/TicketCategories.php:132
+msgid "Choose an existing team."
+msgstr ""
+
+#: includes/Services/TicketCategories.php:138
+msgid "Choose a valid priority."
+msgstr ""
+
+#. translators: %d: maximum number of fields
+#: includes/Services/TicketForms.php:59
+#, php-format
+msgid "A form can have up to %d fields."
+msgstr ""
+
+#: includes/Services/TicketForms.php:67
+msgid "Each field needs a unique key of lowercase letters, numbers and underscores."
+msgstr ""
+
+#: includes/Services/TicketForms.php:70
+#: includes/Services/TicketForms.php:77
+msgid "That field type is not supported."
+msgstr ""
+
+#: includes/Services/TicketForms.php:74
+msgid "Built-in fields keep their type."
+msgstr ""
+
+#: includes/Services/TicketForms.php:89
+msgid "Choice fields need at least one option."
+msgstr ""
+
+#: includes/Services/TicketForms.php:113
+msgid "Built-in fields cannot be removed; hide optional ones instead."
+msgstr ""
+
+#. translators: %s: field label
+#: includes/Services/TicketForms.php:158
+#: includes/Services/TicketForms.php:176
+#: includes/Services/TicketForms.php:204
+#: includes/Services/TicketForms.php:227
+#, php-format
+msgid "%s is required."
+msgstr ""
+
+#. translators: %d: maximum characters
+#: includes/Services/TicketForms.php:181
+#, php-format
+msgid "Keep this under %d characters."
+msgstr ""
+
+#: includes/Services/TicketForms.php:189
+#: includes/Services/TicketForms.php:219
+msgid "Choose one of the options."
+msgstr ""
+
+#: includes/Services/TicketForms.php:197
+msgid "Choose at least one option."
+msgstr ""
+
+#: includes/Services/TicketForms.php:212
+msgid "Choose one of the topics."
+msgstr ""
+
+#: includes/Services/TicketReplies.php:38
+msgid "Invalid reply."
+msgstr ""
+
+#: includes/Services/TicketReplies.php:45
+msgid "This ticket is closed. Open a new ticket and mention this ticket number."
+msgstr ""
+
+#: includes/Services/TicketReplies.php:51
+msgid "Write a reply or attach a file before sending."
+msgstr ""
+
+#: includes/Services/TicketReplies.php:54
+msgid "The reply is too long."
+msgstr ""
+
+#: includes/Services/TicketReplies.php:85
+msgid "The reply could not be saved. Please try again."
+msgstr ""
+
+#: includes/Services/Tickets.php:47
+msgid "Waiting for your reply"
+msgstr ""
+
+#: includes/Services/Tickets.php:78
+msgid "This support request no longer exists."
+msgstr ""
+
+#: includes/Services/Tickets.php:123
+msgid "Name, email, subject and description are required."
+msgstr ""
+
+#: includes/Services/Tickets.php:126
+msgid "The description is too long."
+msgstr ""
+
+#: includes/Services/Tickets.php:184
+msgid "Your request could not be saved. Please try again."
+msgstr ""
+
+#: includes/Services/Tickets.php:255
+msgid "Reopen the ticket before taking it."
+msgstr ""
+
+#: includes/Services/Tickets.php:266
+msgid "Another agent has already taken this ticket."
+msgstr ""
+
+#: includes/Services/Tickets.php:513
+msgid "Choose an active category."
+msgstr ""
+
+#: includes/Services/Tickets.php:613
+msgid "That person cannot work on tickets."
+msgstr ""
+
+#: includes/Services/Tickets.php:616
+msgid "That agent is not in the team this ticket belongs to."
+msgstr ""
+
+#: includes/Services/Tickets.php:625
+msgid "That agent already has as many open tickets as their limit allows."
+msgstr ""
+
+#: includes/Support/FormGuard.php:27
+msgid "Your request could not be accepted. Reload the page and try again."
+msgstr ""
+
+#. translators: 1: required PHP version, 2: current PHP version
+#: softtara-live-chat.php:39
+#, php-format
+msgid "Softtara Live Chat needs PHP %1$s or newer. This site runs PHP %2$s, so the plugin has not been loaded."
+msgstr ""
+
+#. translators: %d: chat number
+#: includes/Rest/AgentChatController.php
+msgid "Visitor #%d"
+msgstr ""
+
+#: includes/Admin/ServicesBanner.php:108
+msgid "Unknown choice."
+msgstr ""
+
+#: includes/Admin/ServicesBanner.php:113
+msgid "Hi Softtara, I’d like to talk about a website."
+msgstr ""
+
+#: includes/Admin/ServicesBanner.php:179
+#: includes/Admin/StatusPage.php:42
+#: includes/Rest/AgentChatController.php:391
+#: includes/Rest/AgentTicketController.php:422
+#: includes/Rest/Controller.php:44
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: includes/Frontend/Strings.php:890
+msgid "From Softtara, the makers of this plugin"
+msgstr ""
+
+#: includes/Frontend/Strings.php:891
+msgid "From the makers of Softtara Live Chat"
+msgstr ""
+
+#: includes/Frontend/Strings.php:892
+msgid "Need a website, or help with this one?"
+msgstr ""
+
+#: includes/Frontend/Strings.php:893
+msgid "Softtara designs and builds WordPress websites: new sites, redesigns, speed and security fixes, and custom features like this plugin. Tell us what you need on WhatsApp, or see our work."
+msgstr ""
+
+#: includes/Frontend/Strings.php:894
+msgid "Chat on WhatsApp"
+msgstr ""
+
+#: includes/Frontend/Strings.php:895
+msgid "WhatsApp"
+msgstr ""
+
+#: includes/Frontend/Strings.php:896
+msgid "Visit softtara.com"
+msgstr ""
+
+#: includes/Frontend/Strings.php:897
+msgid "softtara.com"
+msgstr ""
+
+#. translators: %s: phone number.
+#: includes/Frontend/Strings.php:899
+#, php-format
+msgid "or call %s"
+msgstr ""
+
+#: includes/Frontend/Strings.php:900
+msgid "Remind me later"
+msgstr ""
+
+#: includes/Frontend/Strings.php:901
+msgid "Don’t show again"
+msgstr ""
+
+#: includes/Frontend/Strings.php:902
+msgid "Close, remind me later"
+msgstr ""
+
+#: includes/Frontend/Strings.php:903
+msgid "Need a website?"
+msgstr ""
+
+#: includes/Frontend/Strings.php:904
+msgid "Softtara, the makers of this plugin, builds WordPress sites."
+msgstr ""

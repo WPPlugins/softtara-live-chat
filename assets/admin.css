@@ -1,0 +1,504 @@
+/*
+ * Softtara Live Chat: admin workspace styles.
+ * Every rule is scoped under .stlc-desk so WordPress admin screens are untouched.
+ */
+
+.stlc-desk {
+	--stlc-paper: #f4f6fb;
+	--stlc-surface: #ffffff;
+	--stlc-ink: #172033;
+	--stlc-muted: #5b6478;
+	--stlc-line: #dce1ec;
+	--stlc-accent: #127c73;
+	--stlc-accent-ink: #ffffff;
+	--stlc-warn: #8a5211;
+	--stlc-warn-soft: #f6e7cf;
+	--stlc-fail: #9a2b1d;
+	--stlc-fail-soft: #f5dcd6;
+	--stlc-pass-soft: #dbe8e0;
+	--stlc-display: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	--stlc-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	--stlc-s1: 4px;
+	--stlc-s2: 8px;
+	--stlc-s3: 12px;
+	--stlc-s4: 16px;
+	--stlc-s5: 24px;
+	--stlc-s6: 36px;
+
+	box-sizing: border-box;
+	max-width: 1040px;
+	margin: var(--stlc-s5) var(--stlc-s5) var(--stlc-s6) 0;
+	padding: var(--stlc-s6) var(--stlc-s6) var(--stlc-s5);
+	background: var(--stlc-paper);
+	border: 1px solid var(--stlc-line);
+	border-radius: 6px;
+	color: var(--stlc-ink);
+	font-family: var(--stlc-sans);
+	font-size: 14px;
+	line-height: 1.55;
+}
+
+.stlc-desk *,
+.stlc-desk *::before,
+.stlc-desk *::after {
+	box-sizing: inherit;
+}
+
+/* WordPress moves admin notices next to the first h1; keep them in our column. */
+.stlc-desk .notice {
+	margin: 0 0 var(--stlc-s5);
+}
+
+.stlc-desk .stlc-title {
+	margin: 0;
+	padding: 0;
+	font-family: var(--stlc-display);
+	font-size: 34px;
+	font-weight: 600;
+	line-height: 1.15;
+	letter-spacing: -0.01em;
+	color: var(--stlc-ink);
+}
+
+.stlc-lede {
+	margin: var(--stlc-s1) 0 var(--stlc-s5);
+	color: var(--stlc-muted);
+}
+
+.stlc-summary {
+	margin: 0 0 var(--stlc-s4);
+	padding: var(--stlc-s3) var(--stlc-s4);
+	border-left: 4px solid var(--stlc-accent);
+	background: var(--stlc-surface);
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.stlc-summary--warn { border-left-color: var(--stlc-warn); }
+.stlc-summary--fail { border-left-color: var(--stlc-fail); }
+
+/* Checks ledger: state is carried by glyph, shape and words, not colour alone. */
+.stlc-ledger {
+	margin: 0 0 var(--stlc-s6);
+	padding: 0;
+	list-style: none;
+	border-top: 1px solid var(--stlc-line);
+}
+
+.stlc-ledger__row {
+	display: grid;
+	grid-template-columns: 32px minmax(150px, 220px) 1fr auto;
+	grid-template-areas: "mark label detail state";
+	align-items: baseline;
+	gap: var(--stlc-s1) var(--stlc-s4);
+	margin: 0;
+	padding: var(--stlc-s3) var(--stlc-s2);
+	border-bottom: 1px solid var(--stlc-line);
+}
+
+.stlc-ledger__row .stlc-mark { grid-area: mark; align-self: center; }
+.stlc-ledger__label { grid-area: label; font-weight: 600; }
+.stlc-ledger__detail { grid-area: detail; color: var(--stlc-muted); }
+.stlc-ledger__state { grid-area: state; font-size: 12px; font-weight: 600; white-space: nowrap; }
+
+.stlc-mark {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 24px;
+	height: 24px;
+	border: 2px solid currentColor;
+	border-radius: 50%;
+	font-size: 13px;
+	font-weight: 700;
+	line-height: 1;
+}
+
+.stlc-mark--small {
+	width: 18px;
+	height: 18px;
+	margin-right: var(--stlc-s1);
+	font-size: 11px;
+	vertical-align: -3px;
+}
+
+.stlc-state--pass .stlc-mark,
+.stlc-state--pass .stlc-ledger__state { color: var(--stlc-accent); }
+.stlc-state--pass .stlc-mark { background: var(--stlc-pass-soft); }
+
+.stlc-state--warn .stlc-mark,
+.stlc-state--warn .stlc-ledger__state { color: var(--stlc-warn); }
+.stlc-state--warn .stlc-mark { background: var(--stlc-warn-soft); border-radius: 7px; }
+
+.stlc-state--fail .stlc-mark,
+.stlc-state--fail .stlc-ledger__state { color: var(--stlc-fail); }
+.stlc-state--fail .stlc-mark { background: var(--stlc-fail-soft); border-radius: 0; border-width: 3px; }
+
+.stlc-state--info .stlc-mark,
+.stlc-state--info .stlc-ledger__state { color: var(--stlc-muted); }
+.stlc-state--info .stlc-mark { border-style: dashed; font-style: italic; font-family: var(--stlc-display); }
+
+.stlc-state--off { color: var(--stlc-muted); }
+.stlc-state--off .stlc-mark { border-style: dotted; }
+
+/* Sections */
+.stlc-section {
+	margin: 0 0 var(--stlc-s6);
+}
+
+.stlc-desk .stlc-heading {
+	margin: 0 0 var(--stlc-s2);
+	padding: 0;
+	font-family: var(--stlc-sans);
+	font-size: 17px;
+	font-weight: 650;
+	color: var(--stlc-ink);
+}
+
+.stlc-desk .stlc-subheading {
+	margin: 0 0 var(--stlc-s1);
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--stlc-ink);
+}
+
+.stlc-help,
+.stlc-empty {
+	max-width: 70ch;
+	margin: 0 0 var(--stlc-s3);
+	color: var(--stlc-muted);
+}
+
+.stlc-empty {
+	padding: var(--stlc-s4);
+	border: 1px dashed var(--stlc-line);
+	border-radius: 4px;
+	background: var(--stlc-surface);
+}
+
+/* Tables */
+.stlc-scroll {
+	max-width: 100%;
+	overflow-x: auto;
+	border: 1px solid var(--stlc-line);
+	border-radius: 4px;
+	background: var(--stlc-surface);
+}
+
+.stlc-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.stlc-table th,
+.stlc-table td {
+	padding: var(--stlc-s2) var(--stlc-s3);
+	border-bottom: 1px solid var(--stlc-line);
+	text-align: left;
+	vertical-align: middle;
+}
+
+.stlc-table tbody tr:last-child td { border-bottom: 0; }
+
+.stlc-table th {
+	font-size: 12px;
+	font-weight: 600;
+	color: var(--stlc-muted);
+	background: var(--stlc-paper);
+}
+
+.stlc-table code {
+	padding: 0;
+	background: none;
+	font-size: 12.5px;
+}
+
+.stlc-table td.stlc-state--pass { color: var(--stlc-ink); }
+.stlc-table td.stlc-state--fail { color: var(--stlc-fail); font-weight: 600; }
+
+.stlc-num {
+	text-align: right !important;
+	font-variant-numeric: tabular-nums;
+}
+
+/* Tools */
+.stlc-tool {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--stlc-s3) var(--stlc-s5);
+	padding: var(--stlc-s4) 0;
+	border-bottom: 1px solid var(--stlc-line);
+}
+
+.stlc-tool:first-of-type { border-top: 1px solid var(--stlc-line); }
+.stlc-tool > div { flex: 1 1 320px; }
+.stlc-tool .stlc-help { margin: 0; }
+
+.stlc-desk .button-primary {
+	background: var(--stlc-accent);
+	border-color: var(--stlc-accent);
+	color: var(--stlc-accent-ink);
+}
+
+.stlc-desk .button-primary:hover,
+.stlc-desk .button-primary:focus {
+	background: #163a2c;
+	border-color: #163a2c;
+	color: var(--stlc-accent-ink);
+}
+
+.stlc-desk .button:focus-visible,
+.stlc-desk input:focus-visible {
+	outline: 2px solid var(--stlc-accent);
+	outline-offset: 2px;
+	box-shadow: none;
+}
+
+/* Data policy */
+.stlc-policy {
+	display: grid;
+	gap: var(--stlc-s2);
+	justify-items: start;
+	padding: var(--stlc-s4);
+	border: 1px solid var(--stlc-line);
+	border-radius: 4px;
+	background: var(--stlc-surface);
+}
+
+.stlc-check {
+	display: flex;
+	gap: var(--stlc-s2);
+	align-items: flex-start;
+}
+
+.stlc-check input { margin-top: 3px; }
+.stlc-check--confirm { color: var(--stlc-muted); }
+
+/* Errors and capabilities */
+.stlc-errors {
+	margin: 0 0 var(--stlc-s3);
+	padding: 0;
+	list-style: none;
+}
+
+.stlc-errors li {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--stlc-s1) var(--stlc-s3);
+	padding: var(--stlc-s2) 0;
+	border-bottom: 1px solid var(--stlc-line);
+}
+
+.stlc-errors time { color: var(--stlc-muted); font-variant-numeric: tabular-nums; }
+.stlc-errors__context { color: var(--stlc-muted); word-break: break-word; }
+
+.stlc-caps {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: var(--stlc-s1) var(--stlc-s4);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.stlc-caps li { margin: 0; padding: var(--stlc-s1) 0; }
+.stlc-caps .stlc-state--pass .stlc-mark { color: var(--stlc-accent); }
+
+/* Small screens: the ledger stacks, nothing scrolls sideways. */
+@media (max-width: 782px) {
+	.stlc-desk {
+		margin: var(--stlc-s3) var(--stlc-s3) var(--stlc-s5) 0;
+		padding: var(--stlc-s5) var(--stlc-s4);
+	}
+
+	.stlc-desk .stlc-title { font-size: 28px; }
+
+	.stlc-ledger__row {
+		grid-template-columns: 32px 1fr auto;
+		grid-template-areas:
+			"mark label state"
+			". detail detail";
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.stlc-desk * { transition: none !important; animation: none !important; }
+}
+
+/* Services banner from the plugin's authors (administrators only). */
+.stlc-desk .stlc-promo {
+	position: relative;
+	display: flex;
+	gap: 18px;
+	align-items: flex-start;
+	max-width: 1100px;
+	margin: 12px 0 20px;
+	padding: 20px 64px 18px 22px;
+	border: 1px solid var(--stlc-line);
+	border-radius: 16px;
+	background: #fff;
+	box-shadow: 0 1px 2px rgb(23 32 51 / 0.06), 0 1px 3px rgb(23 32 51 / 0.06);
+}
+
+.stlc-desk .stlc-promo.is-slim {
+	align-items: center;
+	padding: 10px 60px 10px 14px;
+}
+
+.stlc-promo-mark {
+	display: grid;
+	flex: none;
+	place-items: center;
+	width: 48px;
+	height: 48px;
+	border-radius: 14px;
+	background: var(--stlc-ink);
+	color: #fff;
+	font-size: 21px;
+	font-weight: 800;
+}
+
+.is-slim .stlc-promo-mark {
+	width: 38px;
+	height: 38px;
+	border-radius: 11px;
+	font-size: 16px;
+}
+
+.stlc-promo-body {
+	flex: 1;
+	min-width: 0;
+}
+
+.stlc-desk .stlc-promo p {
+	margin: 0;
+}
+
+.stlc-promo-from {
+	color: var(--stlc-muted);
+	font-size: 13px;
+}
+
+.stlc-desk .stlc-promo-title {
+	margin: 4px 0;
+	padding: 0;
+	font-size: 17px;
+	font-weight: 700;
+	color: var(--stlc-ink);
+}
+
+.stlc-promo-text {
+	max-width: 68ch;
+	color: var(--stlc-muted);
+	font-size: 14px;
+	line-height: 1.55;
+}
+
+.stlc-promo-text strong {
+	color: var(--stlc-ink);
+}
+
+.stlc-promo-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	margin-top: 12px;
+}
+
+.is-slim .stlc-promo-actions {
+	margin-top: 6px;
+}
+
+.stlc-desk .stlc-promo-wa,
+.stlc-desk .stlc-promo-site {
+	display: inline-flex;
+	align-items: center;
+	min-height: 40px;
+	padding: 0 16px;
+	border-radius: 10px;
+	font-size: 14px;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.stlc-desk .stlc-promo-wa {
+	background: #0f7b43;
+	color: #fff;
+}
+
+.stlc-desk .stlc-promo-wa:hover,
+.stlc-desk .stlc-promo-wa:focus {
+	background: #0b6236;
+	color: #fff;
+}
+
+.stlc-desk .stlc-promo-site {
+	border: 1px solid var(--stlc-accent);
+	color: #0c5e57;
+}
+
+.stlc-promo-call {
+	color: var(--stlc-muted);
+	font-size: 13px;
+}
+
+.stlc-promo-gap {
+	flex: 1;
+}
+
+.stlc-desk .stlc-promo-link {
+	min-height: 40px;
+	padding: 0 6px;
+	border: 0;
+	background: transparent;
+	color: var(--stlc-muted);
+	font-size: 13px;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+	cursor: pointer;
+}
+
+.stlc-desk .stlc-promo-close {
+	position: absolute;
+	top: 10px;
+	right: 10px;
+	width: 40px;
+	height: 40px;
+	border: 0;
+	border-radius: 10px;
+	background: transparent;
+	color: var(--stlc-muted);
+	font-size: 24px;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.stlc-desk .stlc-promo-close:hover {
+	background: var(--stlc-paper);
+	color: var(--stlc-ink);
+}
+
+@media (max-width: 600px) {
+	.stlc-desk .stlc-promo {
+		padding-right: 52px;
+	}
+
+	.stlc-promo-mark {
+		display: none;
+	}
+}
+
+/* The two dismiss choices stay together when the row wraps. */
+.stlc-promo-dismiss {
+	display: inline-flex;
+	flex-wrap: nowrap;
+	gap: 8px;
+}
+
+.ws-promo-link,
+.stlc-promo-link {
+	white-space: nowrap;
+}

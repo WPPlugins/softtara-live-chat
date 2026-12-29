@@ -1,0 +1,641 @@
+/*
+ * Softtara Live Chat: ticket form and customer portal.
+ * These live inside the theme's content, so they inherit its font, size and
+ * text colour, and only add structure. Lines and fills derive from the text
+ * colour, so they also work on dark themes.
+ */
+
+.stlc-support {
+	--stlc-accent: #1e4d3b;
+	--stlc-line: color-mix(in srgb, currentColor 18%, transparent);
+	--stlc-fill: color-mix(in srgb, currentColor 5%, transparent);
+	--stlc-muted: color-mix(in srgb, currentColor 68%, transparent);
+	--stlc-danger: #a3301f;
+	max-width: 44rem;
+	margin-block: 1.5em;
+}
+
+.stlc-support *,
+.stlc-support *::before,
+.stlc-support *::after {
+	box-sizing: border-box;
+}
+
+.stlc-support .stlc-title {
+	margin: 0 0 0.25em;
+	font-size: 1.5em;
+	line-height: 1.2;
+}
+
+.stlc-support .stlc-title:focus {
+	outline: none;
+}
+
+.stlc-muted {
+	color: var(--stlc-muted);
+}
+
+.stlc-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 0.75em 1.5em;
+	margin: 0 0 1.25em;
+}
+
+.stlc-head p {
+	margin: 0;
+}
+
+.stlc-tools {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5em 1em;
+}
+
+/* Fields */
+.stlc-form {
+	display: grid;
+	gap: 1.1em;
+}
+
+.stlc-field label,
+.stlc-choices legend {
+	display: block;
+	margin: 0 0 0.35em;
+	font-weight: 600;
+}
+
+.stlc-optional {
+	font-weight: 400;
+	color: var(--stlc-muted);
+}
+
+.stlc-support input[type="text"],
+.stlc-support input[type="email"],
+.stlc-support select,
+.stlc-support textarea {
+	display: block;
+	width: 100%;
+	padding: 0.6em 0.75em;
+	border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+	border-radius: 8px;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+}
+
+.stlc-support textarea {
+	resize: vertical;
+	min-height: 7em;
+}
+
+.stlc-support [aria-invalid="true"] {
+	border-color: var(--stlc-danger);
+	box-shadow: 0 0 0 1px var(--stlc-danger);
+}
+
+.stlc-support :focus-visible {
+	outline: 2px solid var(--stlc-accent);
+	outline-offset: 2px;
+}
+
+.stlc-choices {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.stlc-choice {
+	display: flex;
+	align-items: center;
+	gap: 0.5em;
+	margin: 0.3em 0;
+}
+
+.stlc-choice label {
+	margin: 0;
+	font-weight: 400;
+}
+
+.stlc-help {
+	margin: 0.35em 0 0;
+	font-size: 0.9em;
+	color: var(--stlc-muted);
+}
+
+.stlc-error {
+	margin: 0.35em 0 0;
+	color: var(--stlc-danger);
+	font-size: 0.95em;
+}
+
+.stlc-summary {
+	padding: 0.75em 1em;
+	border-inline-start: 4px solid var(--stlc-danger);
+	background: var(--stlc-fill);
+	font-weight: 600;
+}
+
+.stlc-notice {
+	margin: 0 0 1em;
+	padding: 0.75em 1em;
+	border-inline-start: 4px solid var(--stlc-accent);
+	background: var(--stlc-fill);
+}
+
+/* Honeypot: off-screen for people, still in the form for bots. */
+.stlc-trap {
+	position: absolute;
+	left: -10000px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+/* Files */
+.stlc-file-input {
+	display: block;
+	max-width: 100%;
+}
+
+.stlc-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4em;
+	margin: 0.5em 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.stlc-chips li {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.3em;
+	max-width: 100%;
+	padding: 0.15em 0.2em 0.15em 0.7em;
+	border-radius: 999px;
+	background: var(--stlc-fill);
+	border: 1px solid var(--stlc-line);
+	font-size: 0.9em;
+}
+
+.stlc-chip-remove {
+	width: 1.8em;
+	height: 1.8em;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: transparent;
+	color: inherit;
+	font-size: 1.1em;
+	line-height: 1;
+	cursor: pointer;
+}
+
+/* Buttons */
+.stlc-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75em;
+}
+
+.stlc-actions p {
+	margin: 0;
+}
+
+.stlc-support .stlc-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 2.75em;
+	padding: 0 1.25em;
+	border: 1px solid var(--stlc-accent);
+	border-radius: 8px;
+	background: var(--stlc-accent);
+	color: #fff;
+	font: inherit;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.stlc-support .stlc-button[disabled] {
+	opacity: 0.6;
+	cursor: progress;
+}
+
+.stlc-support .stlc-quiet {
+	background: transparent;
+	color: inherit;
+	border-color: var(--stlc-line);
+}
+
+.stlc-link {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+	cursor: pointer;
+}
+
+/* Confirmation: the request number is what the customer needs to keep. */
+.stlc-done {
+	padding: 1.5em 0;
+}
+
+.stlc-number {
+	margin: 0.3em 0 0.6em;
+	font-size: 2.2em;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	font-variant-numeric: tabular-nums;
+	line-height: 1.1;
+}
+
+/* Request list */
+.stlc-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-top: 1px solid var(--stlc-line);
+}
+
+.stlc-row {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	gap: 0.2em 1em;
+	width: 100%;
+	padding: 0.9em 0.25em;
+	border: 0;
+	border-bottom: 1px solid var(--stlc-line);
+	background: none;
+	color: inherit;
+	font: inherit;
+	text-align: start;
+	cursor: pointer;
+}
+
+.stlc-row:hover .stlc-row-subject {
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.stlc-row-subject {
+	font-weight: 600;
+}
+
+.stlc-row-meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 1.25em;
+	grid-column: 1 / -1;
+	color: var(--stlc-muted);
+	font-size: 0.9em;
+}
+
+/* Status: text first; the marker shape adds a second cue. */
+.stlc-status {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4em;
+	font-size: 0.9em;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.stlc-status::before {
+	content: "";
+	width: 0.6em;
+	height: 0.6em;
+	border-radius: 50%;
+	border: 2px solid currentColor;
+}
+
+.stlc-status-waiting_customer {
+	color: #9a5a0f;
+}
+
+.stlc-status-waiting_customer::before {
+	background: currentColor;
+}
+
+.stlc-status-resolved::before,
+.stlc-status-closed::before {
+	border-radius: 2px;
+}
+
+.stlc-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.3em 1.25em;
+	color: var(--stlc-muted);
+}
+
+.stlc-meta .stlc-status {
+	color: inherit;
+}
+
+.stlc-details {
+	margin: 0 0 1.25em;
+}
+
+.stlc-details summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.stlc-details dl {
+	display: grid;
+	grid-template-columns: minmax(8em, max-content) 1fr;
+	gap: 0.3em 1em;
+	margin: 0.75em 0 0;
+}
+
+.stlc-details dd {
+	margin: 0;
+}
+
+/* Thread */
+.stlc-thread {
+	margin: 0 0 1.5em;
+	padding: 0;
+	list-style: none;
+}
+
+.stlc-entry {
+	padding: 1em 0;
+	border-top: 1px solid var(--stlc-line);
+}
+
+.stlc-entry:not(.stlc-mine) {
+	padding-inline: 1em;
+	background: var(--stlc-fill);
+	border-radius: 0 0 8px 8px;
+	border-top: 3px solid var(--stlc-accent);
+}
+
+.stlc-entry-head {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 0.75em;
+	margin: 0 0 0.4em;
+}
+
+.stlc-body {
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.stlc-files {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5em;
+	margin: 0.75em 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.stlc-files img {
+	display: block;
+	max-width: 14em;
+	max-height: 10em;
+	border-radius: 6px;
+}
+
+.stlc-event {
+	margin: 0.5em 0;
+	padding: 0.4em 0;
+	color: var(--stlc-muted);
+	font-size: 0.9em;
+}
+
+.stlc-reply {
+	padding-top: 1.25em;
+	border-top: 1px solid var(--stlc-line);
+}
+
+/* ------------------------------------------------------------------ */
+/* Design layer. Tints are mixed from the theme's text colour or        */
+/* made translucent, so everything still works on dark themes.          */
+/* ------------------------------------------------------------------ */
+
+.stlc-support {
+	--stlc-radius: 14px;
+	padding: clamp(18px, 4vw, 32px);
+	border: 1px solid var(--stlc-line);
+	border-radius: 22px;
+	background: var(--stlc-fill);
+}
+
+.stlc-support .stlc-title {
+	font-weight: 800;
+	letter-spacing: -0.02em;
+}
+
+.stlc-support input[type="text"],
+.stlc-support input[type="email"],
+.stlc-support input[type="search"],
+.stlc-support select,
+.stlc-support textarea {
+	min-height: 46px;
+	padding: 10px 14px;
+	border: 1px solid var(--stlc-line);
+	border-radius: 12px;
+	background: color-mix(in srgb, Canvas 92%, transparent);
+	color: inherit;
+	font: inherit;
+}
+
+.stlc-support input:focus,
+.stlc-support select:focus,
+.stlc-support textarea:focus {
+	border-color: var(--stlc-accent);
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--stlc-accent) 22%, transparent);
+	outline: none;
+}
+
+.stlc-support .stlc-button {
+	min-height: 46px;
+	padding: 0 22px;
+	border-radius: 12px;
+	font-weight: 700;
+	letter-spacing: -0.005em;
+}
+
+.stlc-support .stlc-quiet {
+	border-radius: 12px;
+}
+
+/* Request list: each request is a row card. */
+.stlc-list {
+	display: grid;
+	gap: 8px;
+}
+
+.stlc-row {
+	border: 1px solid var(--stlc-line);
+	border-radius: var(--stlc-radius);
+	background: color-mix(in srgb, Canvas 85%, transparent);
+	transition: border-color 0.15s;
+}
+
+.stlc-row:hover {
+	border-color: color-mix(in srgb, var(--stlc-accent) 55%, transparent);
+}
+
+.stlc-row-subject {
+	font-weight: 700;
+}
+
+/* Status badges: colour plus a shape, so colour is never the only cue. */
+.stlc-status {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 3px 10px 3px 8px;
+	border-radius: 999px;
+	background: color-mix(in srgb, currentColor 10%, transparent);
+	font-size: 0.85em;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.stlc-status::before {
+	content: "";
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: currentColor;
+}
+
+.stlc-status-new,
+.stlc-status-open,
+.stlc-status-in_progress {
+	background: color-mix(in srgb, #127c73 16%, transparent);
+}
+
+.stlc-status-waiting_customer {
+	background: color-mix(in srgb, #d98a00 20%, transparent);
+}
+
+.stlc-status-waiting_customer::before {
+	border-radius: 2px;
+}
+
+.stlc-status-resolved,
+.stlc-status-closed {
+	background: color-mix(in srgb, currentColor 8%, transparent);
+}
+
+.stlc-status-resolved::before,
+.stlc-status-closed::before {
+	background: transparent;
+	box-shadow: inset 0 0 0 2px currentColor;
+}
+
+/* Thread as a timeline: a rail on the left, your own messages offset. */
+.stlc-thread {
+	position: relative;
+	padding-left: 22px;
+}
+
+.stlc-thread::before {
+	content: "";
+	position: absolute;
+	top: 8px;
+	bottom: 8px;
+	left: 6px;
+	width: 2px;
+	border-radius: 2px;
+	background: var(--stlc-line);
+}
+
+.stlc-entry {
+	position: relative;
+	padding: 14px 16px;
+	border: 1px solid var(--stlc-line);
+	border-radius: var(--stlc-radius);
+	background: color-mix(in srgb, Canvas 88%, transparent);
+}
+
+.stlc-entry::before {
+	content: "";
+	position: absolute;
+	top: 18px;
+	left: -21px;
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background: var(--stlc-accent);
+	box-shadow: 0 0 0 3px Canvas;
+}
+
+.stlc-entry:not(.stlc-mine) {
+	padding: 14px 16px;
+	border: 1px solid var(--stlc-line);
+	border-left: 3px solid var(--stlc-accent);
+	border-radius: var(--stlc-radius);
+	background: color-mix(in srgb, Canvas 88%, transparent);
+}
+
+.stlc-entry.stlc-mine {
+	margin-left: 8%;
+	border-color: color-mix(in srgb, var(--stlc-accent) 35%, transparent);
+	background: color-mix(in srgb, var(--stlc-accent) 7%, Canvas);
+}
+
+.stlc-entry.stlc-mine::before {
+	background: Canvas;
+	box-shadow: inset 0 0 0 2px var(--stlc-accent), 0 0 0 3px Canvas;
+}
+
+.stlc-entry-head {
+	font-weight: 700;
+}
+
+.stlc-event {
+	font-size: 0.85em;
+}
+
+/* Confirmation: a check mark and the request number. */
+.stlc-done {
+	text-align: center;
+}
+
+.stlc-done::before {
+	content: "";
+	display: block;
+	width: 64px;
+	height: 64px;
+	margin: 4px auto 14px;
+	border-radius: 50%;
+	background: var(--stlc-accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") no-repeat center / 30px;
+}
+
+.stlc-number {
+	display: inline-block;
+	padding: 6px 14px;
+	border: 1px dashed var(--stlc-line);
+	border-radius: 10px;
+	font-size: 1.4em;
+	font-weight: 800;
+	letter-spacing: 0.04em;
+}
+
+@media (max-width: 600px) {
+	.stlc-row {
+		grid-template-columns: 1fr;
+	}
+
+	.stlc-number {
+		font-size: 1.8em;
+	}
+}
